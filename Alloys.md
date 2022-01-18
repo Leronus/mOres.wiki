@@ -4,6 +4,8 @@
 - Amethyst Gem
 
 ## Alloy Furnace
+- 8x Tin Ingot
+***
 ![Alloy Furnace](https://i.ibb.co/k15WX13/Alloy-Furnace-Recipe.png)
 
 

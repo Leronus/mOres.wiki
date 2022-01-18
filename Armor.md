@@ -1,3 +1,3 @@
 ## Armor
 
-Copper armor ![Copper armor](https://ibb.co/VjJMM9J)
+Copper armor ![Copper Boots] (https://i.ibb.co/sP233Dx/Copper-Boots-Recipe.png)

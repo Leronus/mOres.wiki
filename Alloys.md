@@ -2,11 +2,12 @@
 - Redstone
 - Bone Meal
 - Amethyst Gem
+- Gunpowder
 
 ## Alloy Furnace
-- 8x Tin Ingot
+- 8x Tin Ingot & 1 Furnace
 ***
-![Alloy Furnace](https://i.ibb.co/k15WX13/Alloy-Furnace-Recipe.png)
+![Alloy Furnace](https://i.ibb.co/nRJYwCQ/Alloy-Furnace-Recipe.png)
 
 
 ## Bronze Ingot

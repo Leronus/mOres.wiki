@@ -11,3 +11,9 @@
 
 ## Bronze Ingot
 ![Bronze Ingot](https://i.ibb.co/0X1TQhs/Bronze-Ingot-Alloy-Recipe.png)
+
+## Sterling Silver
+![Sterling Silver Ingot](https://i.ibb.co/VxQhkVg/Sterling-Silver-Ingot-Alloy-Recipe.png)
+
+## Carbon Steel
+

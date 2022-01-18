@@ -1,7 +1,11 @@
+# Certain full armor sets grant infinity potion effects
+- E.g. when a player wears a ruby helmet, ruby chestplate, ruby leggings and ruby boots, the player will be granted fire resistance. When the player removes one of the armor pieces, the potion effect will instantly disappear.
+Below is a list of all the armors that can be created by mOres. If the armor has a bonus it will be described below.
+
 ## Chainmail
 - No bonus effect for full set
 ***
-![Chainmail Helmet](https://i.ibb.co/VpL4WRw/Chain-Helmet-Recipe.png)
+![Chainmail Helmet](https://i.ibb.co/VpL4WRw/Chain-Helmet-Recipe.png | width = 100)
 ![Chainmail Chestplate](https://i.ibb.co/4ftsgt3/Chain-Chestplate-Recipe.png)
 ![Chainmail Leggings](https://i.ibb.co/qxdmd6X/Chain-Leggings-Recipe.png)
 ![Chainmail Boots](https://i.ibb.co/f2zzps0/Chain-Boots-Recipe.png)

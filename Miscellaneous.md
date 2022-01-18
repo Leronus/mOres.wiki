@@ -1,12 +1,15 @@
 ## Alloy Furnace
+***
 - Used to craft alloys (bronze/carbon_steel/sterling_silver/graphene)
 
+***
 
 ## Duck entity
 ***
 ![Cooked Duck Furnace](https://i.ibb.co/c8JP2sn/Cooked-Duck-Furnace.png)
 ![Cooked Duck Smoker](https://i.ibb.co/YtVK6Sv/Cooked-Duck-Smoker.png)
 
+***
 
 ## Rooiekool (fuel/food)
 - Twice as effective fuel as coal
@@ -14,6 +17,7 @@
 ***
 ![Rooiekool Recipe](https://i.ibb.co/6sYTRMp/Rooiekool-Recipe.png)
 
+***
 
 ## Chain
 - Can be used to craft chainmail [armor](https://github.com/Leronus/mOres/wiki/Armor)

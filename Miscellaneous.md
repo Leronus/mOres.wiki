@@ -19,3 +19,8 @@
 - Can be used to craft chainmail [armor](https://github.com/Leronus/mOres/wiki/Armor)
 ***
 ![Chain Recipe](https://i.ibb.co/pdkwJJx/Chain-Recipe.png)
+
+## Silver Apple
+- Gives strength potion effect
+***
+![Silver Apple Recipe](https://i.ibb.co/NW8vFS3/Silver-Apple-Recipe.png)

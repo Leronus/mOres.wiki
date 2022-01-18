@@ -11,7 +11,7 @@
 - Slightly lower attack damage in comparison to sword
 
 ## Wood
-![Wooden Battleaxe](https://i.ibb.co/d4K0kTb/Wooden-Battleaxe-Recipe.png)
+<img src="https://i.ibb.co/d4K0kTb/Wooden-Battleaxe-Recipe.png" alt="Ruby Helmet" width="440" height="250">
 ![Wooden Mace](https://i.ibb.co/VSHxKtV/Wooden-Mace-Recipe.png)
 ![Wooden Dagger](https://i.ibb.co/QntgSpP/Wooden-Dagger-Recipe.png)
 
@@ -150,8 +150,3 @@
 ![Graphene Battleaxe](https://i.ibb.co/6BdN8NB/Graphene-Battleaxe-Recipe.png)
 ![Graphene Mace](https://i.ibb.co/wMdgMmB/Graphene-Mace-Recipe.png)
 ![Graphene Dagger](https://i.ibb.co/qJkJhBS/Graphene-Dagger-Recipe.png)
-
-
-
-
-

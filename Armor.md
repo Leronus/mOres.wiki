@@ -1,1 +1,3 @@
-## On this page you can find all information regarding the (horse) armor featured in mOres
+## Armor
+
+Copper armor ![Copper armor](https://ibb.co/VjJMM9J)

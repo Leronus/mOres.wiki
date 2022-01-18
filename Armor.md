@@ -1,5 +1,8 @@
 ## Copper
 - No bonus effect
+
+***
+
 ![Copper Boots](https://i.ibb.co/sP233Dx/Copper-Boots-Recipe.png)
 
 ![Copper Leggings](https://i.ibb.co/7YjrrCj/Copper-Leggings-Recipe.png)

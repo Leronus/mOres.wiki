@@ -1,4 +1,4 @@
-# Catalysts:
+## Catalysts
 - Redstone
 - Bone Meal
 - Amethyst Gem

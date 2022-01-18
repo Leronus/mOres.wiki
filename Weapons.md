@@ -11,9 +11,9 @@
 - Slightly lower attack damage in comparison to sword
 
 ## Wood
-<img src="https://i.ibb.co/d4K0kTb/Wooden-Battleaxe-Recipe.png" alt="Ruby Helmet" width="440" height="250">
-![Wooden Mace](https://i.ibb.co/VSHxKtV/Wooden-Mace-Recipe.png)
-![Wooden Dagger](https://i.ibb.co/QntgSpP/Wooden-Dagger-Recipe.png)
+<img src="https://i.ibb.co/d4K0kTb/Wooden-Battleaxe-Recipe.png" alt="Ruby Helmet" width="305" height="105">
+<img src="https://i.ibb.co/VSHxKtV/Wooden-Mace-Recipe.png" alt="Ruby Helmet" width="305" height="105">
+<img src="https://i.ibb.co/QntgSpP/Wooden-Dagger-Recipe.png" alt="Ruby Helmet" width="305" height="105">
 
 ## Stone
 ![Stone Battleaxe](https://i.ibb.co/wwZbL1N/Stone-Battleaxe-Recipe.png)

@@ -5,7 +5,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 ## Chainmail
 - No bonus effect for full set
 ***
-![Chainmail Helmet](https://i.ibb.co/VpL4WRw/Chain-Helmet-Recipe.png | width=100)
+<img src="https://i.ibb.co/VpL4WRw/Chain-Helmet-Recipe.png" alt="Chainmail Helmet" width="100" height="100">
 ![Chainmail Chestplate](https://i.ibb.co/4ftsgt3/Chain-Chestplate-Recipe.png)
 ![Chainmail Leggings](https://i.ibb.co/qxdmd6X/Chain-Leggings-Recipe.png)
 ![Chainmail Boots](https://i.ibb.co/f2zzps0/Chain-Boots-Recipe.png)

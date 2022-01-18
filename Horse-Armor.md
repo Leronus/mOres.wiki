@@ -55,3 +55,15 @@
 ## Graphene
 ![Graphene Horse Armor](https://i.ibb.co/QjkV7sj/Graphene-Horse-Armour-Recipe.png)
 
+## Leather
+![Leather Horse Armor](https://i.ibb.co/540V2kJ/Leather-Horse-Armour-Recipe.png)
+
+## Iron
+![Iron Horse Armor](https://i.ibb.co/N2BqKXr/Iron-Horse-Armour-Recipe.png)
+
+## Gold
+![Gold Horse Armor](https://i.ibb.co/WPxjhKF/Golden-Horse-Armour-Recipe.png)
+
+## Diamond
+![Diamond Horse Armor](https://i.ibb.co/qR8WBt4/Diamond-Horse-Armour-Recipe.png)
+

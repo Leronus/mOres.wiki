@@ -10,10 +10,21 @@
 
 
 ## Bronze Ingot
+- Tin Ingot x Copper Ingot
+***
 ![Bronze Ingot](https://i.ibb.co/0X1TQhs/Bronze-Ingot-Alloy-Recipe.png)
 
 ## Sterling Silver
+- Silver Ingot x Copper Ingot
+***
 ![Sterling Silver Ingot](https://i.ibb.co/VxQhkVg/Sterling-Silver-Ingot-Alloy-Recipe.png)
 
 ## Carbon Steel
+- Iron Ingot x Coal
+***
+![Carbon Steel Ingot](https://i.ibb.co/dWhdhnR/Carbon-Steel-Ingot-Alloy-Recipe.png)
 
+## Graphene
+- Diamond x Carbonado Gem
+***
+![Graphene Gem](https://i.ibb.co/bH9GqN2/Graphene-Alloy-Recipe.png)

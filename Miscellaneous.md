@@ -20,6 +20,11 @@
 ***
 ![Chain Recipe](https://i.ibb.co/pdkwJJx/Chain-Recipe.png)
 
+## Bronze Apple
+- Gives haste & night vision potion effect
+***
+![Bronze Apple Recipe](https://i.ibb.co/wRJCKwY/Bronze-Apple-Recipe.png)
+
 ## Silver Apple
 - Gives strength potion effect
 ***

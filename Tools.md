@@ -1,1 +1,114 @@
 ## Copper
+![Copper Pickaxe](https://i.ibb.co/BwSgbSX/Copper-Pickaxe-Recipe.png)
+![Copper Axe](https://i.ibb.co/XSSp3mV/Copper-Axe-Recipe.png)
+![Copper Shovel](https://i.ibb.co/QCvmBtz/Copper-Shovel-Recipe.png)
+![Copper Hoe](https://i.ibb.co/HC4QK2D/Copper-Hoe-Recipe.png)
+
+## Tin
+![Tin Pickaxe](https://i.ibb.co/TWWTFk8/Tin-Pickaxe-Recipe.png)
+![Tin Axe](https://i.ibb.co/rxK7VGh/Tin-Axe-Recipe.png)
+![Tin Shovel](https://i.ibb.co/GsvKkFN/Tin-Shovel-Recipe.png)
+![Tin Hoe](https://i.ibb.co/54FBJvZ/Tin-Hoe-Recipe.png)
+
+## Bronze
+![Bronze Pickaxe](https://i.ibb.co/Rgx22dB/Bronze-Pickaxe-Recipe.png)
+![Bronze Axe](https://i.ibb.co/25jYFqg/Bronze-Axe-Recipe.png)
+![Bronze Shovel](https://i.ibb.co/M65Ct5C/Bronze-Shovel-Recipe.png)
+![Bronze Hoe](https://i.ibb.co/Q8Mgk7Q/Bronze-Hoe-Recipe.png)
+
+## Silver
+![Silver Pickaxe](https://i.ibb.co/crddpN8/Silver-Pickaxe-Recipe.png)
+![Silver Axe](https://i.ibb.co/XLCJQ21/Silver-Axe-Recipe.png)
+![Silver Shovel](https://i.ibb.co/5xVWS3F/Silver-Shovel-Recipe.png)
+![Silver Hoe](https://i.ibb.co/7vDg4DM/Silver-Hoe-Recipe.png)
+
+## Sterling Silver
+![Sterling Silver Pickaxe](https://i.ibb.co/Y2g1ZR3/Sterling-Silver-Pickaxe-Recipe.png)
+![Sterling Silver Axe](https://i.ibb.co/54XZTC0/Sterling-Silver-Axe-Recipe.png)
+![Sterling Silver Shovel](https://i.ibb.co/P1L5bS2/Sterling-Silver-Shovel-Recipe.png)
+![Sterling Silver Hoe](https://i.ibb.co/YQWdSwQ/Sterling-Silver-Hoe-Recipe.png)
+
+## Cobalt
+![Cobalt Pickaxe](https://i.ibb.co/WkVnYDr/Cobalt-Pickaxe-Recipe.png)
+![Cobalt Axe](https://i.ibb.co/2ZQQdwZ/Cobalt-Axe-Recipe.png)
+![Cobalt Shovel](https://i.ibb.co/BGGVDLF/Cobalt-Shovel-Recipe.png)
+![Cobalt Hoe](https://i.ibb.co/fnT9r11/Cobalt-Hoe-Recipe.png)
+
+## Carbon Steel
+![Carbon Steel Pickaxe](https://i.ibb.co/DQ1xmLD/Carbon-Steel-Pickaxe-Recipe.png)
+![Carbon Steel Axe](https://i.ibb.co/j87n5MT/Carbon-Steel-Axe-Recipe.png)
+![Carbon Steel Shovel](https://i.ibb.co/SsNR16q/Carbon-Steel-Shovel-Recipe.png)
+![Carbon Steel Hoe](https://i.ibb.co/fQzhkMz/Carbon-Steel-Hoe-Recipe.png)
+
+## Amethyst
+![Amethyst Pickaxe](https://i.ibb.co/ngPDsRR/Amethyst-Pickaxe-Recipe.png)
+![Amethyst Axe](https://i.ibb.co/5KB6Crc/Amethyst-Axe-Recipe.png)
+![Amethyst Shovel](https://i.ibb.co/P1YFGKg/Amethyst-Shovel-Recipe.png)
+![Amethyst Hoe](https://i.ibb.co/zrrMGWN/Amethyst-Hoe-Recipe.png)
+
+## Obsidian
+![Obsidian Pickaxe](https://i.ibb.co/G75QGFD/Obsidian-Pickaxe-Recipe.png)
+![Obsidian Axe](https://i.ibb.co/HCFPsgb/Obsidian-Axe-Recipe.png)
+![Obsidian Shovel](https://i.ibb.co/QDc3hSJ/Obsidian-Shovel-Recipe.png)
+![Obsidian Hoe](https://i.ibb.co/HVwZQ5V/Obsidian-Hoe-Recipe.png)
+
+## Emerald
+![Emerald Pickaxe](https://i.ibb.co/mBHYSZn/Emerald-Pickaxe-Recipe.png)
+![Emerald Axe](https://i.ibb.co/TTLcsx2/Emerald-Axe-Recipe.png)
+![Emerald Shovel](https://i.ibb.co/rxTP62h/Emerald-Shovel-Recipe.png)
+![Emerald Hoe](https://i.ibb.co/XjJCMQd/Emerald-Hoe-Recipe.png)
+
+## Topaz
+![Topaz Pickaxe](https://i.ibb.co/7tSVbJv/Topaz-Pickaxe-Recipe.png)
+![Topaz Axe](https://i.ibb.co/YhFtQZ3/Topaz-Axe-Recipe.png)
+![Topaz Shovel](https://i.ibb.co/wCQwQwY/Topaz-Shovel-Recipe.png)
+![Topaz Hoe](https://i.ibb.co/qD3RQbt/Topaz-Hoe-Recipe.png)
+
+## Tourmaline
+![Tourmaline Pickaxe](https://i.ibb.co/nBVKyMS/Tourmaline-Pickaxe-Recipe.png)
+![Tourmaline Axe](https://i.ibb.co/9NwVQqL/Tourmaline-Axe-Recipe.png)
+![Tourmaline Shovel](https://i.ibb.co/nQj9GF2/Tourmaline-Shovel-Recipe.png)
+![Tourmaline Hoe](https://i.ibb.co/R2Xt75H/Tourmaline-Hoe-Recipe.png)
+
+## Tanzanite
+![Tanzanite Pickaxe](https://i.ibb.co/dLDVxwv/Tanzanite-Pickaxe-Recipe.png)
+![Tanzanite Axe](https://i.ibb.co/yBnDWdC/Tanzanite-Axe-Recipe.png)
+![Tanzanite Shovel](https://i.ibb.co/BwF71DK/Tanzanite-Shovel-Recipe.png)
+![Tanzanite Hoe](https://i.ibb.co/r6ZTPg9/Tanzanite-Hoe-Recipe.png)
+
+## Ruby
+![Ruby Pickaxe](https://i.ibb.co/PwS8TvW/Ruby-Pickaxe-Recipe.png)
+![Ruby Axe](https://i.ibb.co/KK4xskj/Ruby-Axe-Recipe.png)
+![Ruby Shovel](https://i.ibb.co/48LVgvn/Ruby-Shovel-Recipe.png)
+![Ruby Hoe](https://i.ibb.co/HrrcVkK/Ruby-Hoe-Recipe.png)
+
+## Sapphire
+![Sapphire Pickaxe](https://i.ibb.co/mJ3L4Ky/Sapphire-Pickaxe-Recipe.png)
+![Sapphire Axe](https://i.ibb.co/J3DxZPs/Sapphire-Axe-Recipe.png)
+![Sapphire Shovel](https://i.ibb.co/Mkbf7W9/Sapphire-Shovel-Recipe.png)
+![Sapphire Hoe](https://i.ibb.co/9qrc8F8/Sapphire-Hoe-Recipe.png)
+
+## Moissanite
+![Moissanite Pickaxe](https://i.ibb.co/m4FxK9w/Moissanite-Pickaxe-Recipe.png)
+![Moissanite Axe](https://i.ibb.co/DRbhh2V/Moissanite-Axe-Recipe.png)
+![Moissanite Shovel](https://i.ibb.co/1q1JDCX/Moissanite-Shovel-Recipe.png)
+![Moissanite Hoe](https://i.ibb.co/qBPFrq5/Moissanite-Hoe-Recipe.png)
+
+## Carbonado
+![Carbonado Pickaxe](https://i.ibb.co/42hSdyf/Onyx-Pickaxe-Recipe.png)
+![Carbonado Axe](https://i.ibb.co/L1YrgZm/Onyx-Axe-Recipe.png)
+![Carbonado Shovel](https://i.ibb.co/hRZQGn9/Onyx-Shovel-Recipe.png)
+![Carbonado Hoe](https://i.ibb.co/rb5XNYq/Onyx-Hoe-Recipe.png)
+
+## Turquoise
+![Turquoise Pickaxe](https://i.ibb.co/JrsCwQX/Turquoise-Pickaxe-Recipe.png)
+![Turquoise Axe](https://i.ibb.co/qCCGLNd/Turquoise-Axe-Recipe.png)
+![Turquoise Shovel](https://i.ibb.co/X46NW3c/Turquoise-Shovel-Recipe.png)
+![Turquoise Hoe](https://i.ibb.co/M7CvyY0/Turquoise-Hoe-Recipe.png)
+
+## Graphene
+![Graphene Pickaxe](https://i.ibb.co/Qc8nKSr/Graphene-Pickaxe-Recipe.png)
+![Graphene Axe](https://i.ibb.co/ph72jK5/Graphene-Axe-Recipe.png)
+![Graphene Shovel](https://i.ibb.co/BVK4nDX/Graphene-Shovel-Recipe.png)
+![Graphene Hoe](https://i.ibb.co/j5hRzWB/Graphene-Hoe-Recipe.png)
+

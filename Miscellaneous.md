@@ -1,5 +1,4 @@
 ## Alloy Furnace
-***
 - Used to craft alloys (bronze/carbon_steel/sterling_silver/graphene)
 
 

@@ -1,7 +1,7 @@
 ## Alloy Furnace
 ![Alloy Furnace](https://i.ibb.co/k15WX13/Alloy-Furnace-Recipe.png)
 
-**Catalysts:**
+**# Catalysts:**
 - Redstone
 - Bone Meal
 - Amethyst Gem

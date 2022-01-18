@@ -116,5 +116,5 @@
 ## Netherite
 - Protection: 15
 ***
-Image coming soon
+![Netherite Horse Armor](https://i.ibb.co/ZWnScRw/Netherite-Horse-Armour-Recipe.png)
 

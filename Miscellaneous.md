@@ -29,3 +29,8 @@
 - Gives strength potion effect
 ***
 ![Silver Apple Recipe](https://i.ibb.co/NW8vFS3/Silver-Apple-Recipe.png)
+
+## Flint & Steel
+- Steel ingot instead of iron ingot alternative
+***
+![Flint and Steel](https://i.ibb.co/Y3zrfj0/Flint-and-Steel-Recipe.png)

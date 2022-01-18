@@ -2,8 +2,8 @@
 
 On this page you can find all information regarding mOres.
 
-* [Armor](https://github.com/Leronus/mOres/wiki/Armor)
 * [Alloys](https://github.com/Leronus/mOres/wiki/Alloys)
+* [Armor](https://github.com/Leronus/mOres/wiki/Armor)
 * [Horse Armor](https://github.com/Leronus/mOres/wiki/Horse-Armor)
 * [Miscellaneous](https://github.com/Leronus/mOres/wiki/Miscellaneous)
 * [Shields](https://github.com/Leronus/mOres/wiki/Shields)

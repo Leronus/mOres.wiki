@@ -69,18 +69,18 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 ## Amethyst
 - ![Slow-Falling](https://i.ibb.co/njjGNmr/Slow-Falling.png) **Slow falling** bonus effect for full set 
 ***
-<img src="https://i.ibb.co/KNtdZrz/Amethyst-Helmet-Recipe.png" alt="Amethyst Helmet" width="440" height="250">
-<img src="https://i.ibb.co/gv76dnt/Amethyst-Chestplate-Recipe.png" alt="Amethyst Helmet" width="440" height="250">
-<img src="https://i.ibb.co/LPRR0hC/Amethyst-Leggings-Recipe.png" alt="Amethyst Helmet" width="440" height="250">
+<img src="https://ibb.co/w6q39Q8/Amethyst-Helmet-Recipe.png" alt="Amethyst Helmet" width="440" height="250">
+<img src="https://ibb.co/x2MKVSm/Amethyst-Chestplate-Recipe.png" alt="Amethyst Helmet" width="440" height="250">
+<img src="https://ibb.co/0r26CNw/Amethyst-Leggings-Recipe.png" alt="Amethyst Helmet" width="440" height="250">
 <img src="https://i.ibb.co/x2MdXRS/Amethyst-Boots-Recipe.png" alt="Amethyst Helmet" width="440" height="250">
 
 ## Obsidian
 - **50% knockback resistance**
 ***
 <img src="https://i.ibb.co/K2kWyXJ/Obsidian-Helmet-Recipe.png" alt="Obsidian Helmet" width="440" height="250">
-<img src="https://i.ibb.co/SR2jR6S/Obsidian-Chestplace-Recipe.png" alt="Obsidian Helmet" width="440" height="250">
-<img src="https://i.ibb.co/bvWd2Mw/Obsidian-Leggings-Recipe.png" alt="Obsidian Helmet" width="440" height="250">
-<img src="https://i.ibb.co/NrPK72p/Obsidian-Boots-Recipe.png" alt="Obsidian Helmet" width="440" height="250">
+<img src="https://i.ibb.co/SR2jR6S/Obsidian-Chestplace-Recipe.png" alt="Obsidian Chestplace" width="440" height="250">
+<img src="https://i.ibb.co/bvWd2Mw/Obsidian-Leggings-Recipe.png" alt="Obsidian Leggings" width="440" height="250">
+<img src="https://i.ibb.co/NrPK72p/Obsidian-Boots-Recipe.png" alt="Obsidian Boots" width="440" height="250">
 
 ## Emerald
 - ![Luck](https://i.ibb.co/Y0kbZfq/Luck.png) **Luck** bonus effect for full set 

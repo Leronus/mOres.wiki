@@ -75,7 +75,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/x2MdXRS/Amethyst-Boots-Recipe.png" alt="Amethyst Helmet" width="440" height="250">
 
 ## Obsidian
-- ![Strength](https://i.ibb.co/c8gG5L1/Strenght.png) ![Slowness](https://i.ibb.co/d7ZdK2Q/Slowness.png) **Strength** & **slowness** bonus effect for full set 
+- **50% knockback resistance**
 ***
 <img src="https://i.ibb.co/K2kWyXJ/Obsidian-Helmet-Recipe.png" alt="Obsidian Helmet" width="440" height="250">
 <img src="https://i.ibb.co/SR2jR6S/Obsidian-Chestplace-Recipe.png" alt="Obsidian Helmet" width="440" height="250">
@@ -115,7 +115,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/M9Mjxt7/Tanzanite-Boots-Recipe.png" alt="Tanzanite Helmet" width="440" height="250">
 
 ## Ruby
-- ![Fire-Resistance](https://i.ibb.co/df5QwWT/Fire-Resistance.png) **Fire resistance** bonus effect for full set 
+- ![Fire-Resistance](https://i.ibb.co/df5QwWT/Fire-Resistance.png) **Fire Resistance** bonus effect for full set 
 ***
 <img src="https://i.ibb.co/fN8DsFk/Ruby-Helmet-Recipe.png" alt="Ruby Helmet" width="440" height="250">
 <img src="https://i.ibb.co/Nt2Mjyj/Ruby-Chestplate-Recipe.png" alt="Ruby Helmet" width="440" height="250">
@@ -123,7 +123,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/kmT3ZVL/Ruby-Boots-Recipe.png" alt="Ruby Helmet" width="440" height="250">
 
 ## Sapphire
-- ![Night-Vision](https://i.ibb.co/3vQHqH5/Night-Vision.png) **Night vision** bonus effect for full set 
+- ![Night-Vision](https://i.ibb.co/3vQHqH5/Night-Vision.png) **Night Vision** bonus effect for full set 
 ***
 <img src="https://i.ibb.co/K69gFMv/Sapphire-Helmet-Recipe.png" alt="Sapphire Helmet" width="440" height="250">
 <img src="https://i.ibb.co/xHnZPT6/Sapphire-Chestplate-Recipe.png" alt="Sapphire Helmet" width="440" height="250">
@@ -131,14 +131,14 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/qnznN4Q/Sapphire-Boots-Recipe.png" alt="Sapphire Helmet" width="440" height="250">
 
 ## Moissanite
-- No bonus effect for full set 
+- **Conduit Power** effect for full set 
 ***
 <img src="https://i.ibb.co/jyGLX0R/Moissanite-Helmet-Recipe.png" alt="Moissanite Helmet" width="440" height="250">
 <img src="https://i.ibb.co/12krg3P/Moissanite-Chestplate-Recipe.png" alt="Moissanite Helmet" width="440" height="250">
 <img src="https://i.ibb.co/ygm5VKk/Moissanite-Leggings-Recipe.png" alt="Moissanite Helmet" width="440" height="250">
 <img src="https://i.ibb.co/qrmwmRz/Moissanite-Boots-Recipe.png" alt="Moissanite Helmet" width="440" height="250">
 
-## Carbonado
+## Onyx
 - No bonus effect for full set
 ***
 <img src="https://i.ibb.co/74bxnsL/Onyx-Helmet-Recipe.png" alt="Carbonado Helmet" width="440" height="250">
@@ -147,7 +147,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/p1gCK1N/Onyx-Boots-Recipe.png" alt="Carbonado Helmet" width="440" height="250">
 
 ## Turquoise
-- ![Water-Breathing](https://i.ibb.co/LNS4Ktm/Water-Breathing.png) ![Dolphin-s-Grace](https://i.ibb.co/8KMFt3P/Dolphin-s-Grace.png)  **Water breathing** & **dolphin's grace** effect for full set 
+- ![Water-Breathing](https://i.ibb.co/LNS4Ktm/Water-Breathing.png) ![Dolphin-s-Grace](https://i.ibb.co/8KMFt3P/Dolphin-s-Grace.png)  **Water Breathing** & **Dolphin's Grace** effect for full set 
 ***
 <img src="https://i.ibb.co/gWJj40v/Turquoise-Helmet-Recipe.png" alt="Turquoise Helmet" width="440" height="250">
 <img src="https://i.ibb.co/nRRcFpT/Turquoise-Chestplate-Recipe.png" alt="Turquoise Helmet" width="440" height="250">

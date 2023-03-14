@@ -9,7 +9,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/4ftsgt3/Chain-Chestplate-Recipe.png" alt="Chainmail Chestplate" width="440" height="250">
 <img src="https://i.ibb.co/qxdmd6X/Chain-Leggings-Recipe.png" alt="Chainmail Leggings" width="440" height="250">
 <img src="https://i.ibb.co/f2zzps0/Chain-Boots-Recipe.png" alt="Chainmail Boots" width="440" height="250">
-
+<br />
 ## Copper
 - No bonus effect for full set
 ***

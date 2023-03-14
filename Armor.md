@@ -2,6 +2,7 @@
 - E.g. when a player wears a ruby helmet, ruby chestplate, ruby leggings and ruby boots, the player will be granted fire resistance. When the player removes one of the armor pieces, the potion effect will instantly disappear.
 Below is a list of all the armors that can be created by mOres. If the armor has a bonus it will be described below.
 
+
 ## Chainmail
 - No bonus effect for full set
 ***
@@ -9,7 +10,8 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/4ftsgt3/Chain-Chestplate-Recipe.png" alt="Chainmail Chestplate" width="440" height="250">
 <img src="https://i.ibb.co/qxdmd6X/Chain-Leggings-Recipe.png" alt="Chainmail Leggings" width="440" height="250">
 <img src="https://i.ibb.co/f2zzps0/Chain-Boots-Recipe.png" alt="Chainmail Boots" width="440" height="250">
-<br /><br />
+
+
 ## Copper
 - No bonus effect for full set
 ***
@@ -26,6 +28,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/y8ft9CZ/Tin-Leggings-Recipe.png" alt="Tin Leggings" width="440" height="250">
 <img src="https://i.ibb.co/s3Q762b/Tin-Boots-Recipe.png" alt="Tin Boots" width="440" height="250">
 
+
 ## Bronze
 - No bonus effect for full set
 ***
@@ -33,6 +36,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/sjhGS8k/Bronze-Chestplate-Recipe.png" alt="Bronze Helmet" width="440" height="250">
 <img src="https://i.ibb.co/F7cdgjc/Bronze-Leggings-Recipe.png" alt="Bronze Helmet" width="440" height="250">
 <img src="https://i.ibb.co/0B5YtVV/Bronze-Boots-Recipe.png" alt="Bronze Helmet" width="440" height="250">
+
 
 ## Silver
 - No bonus effect for full set
@@ -42,6 +46,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/0CgQyJJ/Silver-Leggings-Recipe.png" alt="Silver Helmet" width="440" height="250">
 <img src="https://i.ibb.co/nstF4xL/Silver-Boots-Recipe.png" alt="Silver Helmet" width="440" height="250">
 
+
 ## Sterling Silver
 - No bonus effect for full set
 ***
@@ -49,6 +54,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/wc2ftdQ/Sterling-Silver-Chestplate-Recipe.png" alt="Sterling Silver Helmet" width="440" height="250">
 <img src="https://i.ibb.co/99nPmtd/Sterling-Silver-Leggings-Recipe.png" alt="Sterling Silver Helmet" width="440" height="250">
 <img src="https://i.ibb.co/Y3yYmKd/Sterling-Silver-Boots-Recipe.png" alt="Sterling Silver Helmet" width="440" height="250">
+
 
 ## Cobalt
 - ![Haste](https://i.ibb.co/ygNKMsG/Haste.png) **Haste** bonus effect for full set
@@ -58,6 +64,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/YyR1Wyr/Cobalt-Leggings-Recipe.png" alt="Cobalt Helmet" width="440" height="250">
 <img src="https://i.ibb.co/LSmChQj/Cobalt-Boots-Recipe.png" alt="Cobalt Helmet" width="440" height="250">
 
+
 ## Carbon Steel
 - No bonus effect for full set
 ***
@@ -65,6 +72,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/6mb2Wmp/Carbon-Steel-Chestplate-Recipe.png" alt="Carbon Steel Helmet" width="440" height="250">
 <img src="https://i.ibb.co/LSCBd21/Carbon-Steel-Leggings-Recipe.png" alt="Carbon Steel Helmet" width="440" height="250">
 <img src="https://i.ibb.co/gFwsyHY/Carbon-Steel-Boots-Recipe.png" alt="Carbon Steel Helmet" width="440" height="250">
+
 
 ## Amethyst
 - ![Slow-Falling](https://i.ibb.co/njjGNmr/Slow-Falling.png) **Slow falling** bonus effect for full set 
@@ -74,6 +82,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/cQ3Z65m/Amethyst-Leggings.png" alt="Amethyst Helmet" width="440" height="220">
 <img src="https://i.ibb.co/bXx6Tgw/Amethyst-Boots.png" alt="Amethyst Helmet" width="440" height="220">
 
+
 ## Obsidian
 - **50% knockback resistance**
 ***
@@ -81,6 +90,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/SR2jR6S/Obsidian-Chestplace-Recipe.png" alt="Obsidian Chestplace" width="440" height="250">
 <img src="https://i.ibb.co/bvWd2Mw/Obsidian-Leggings-Recipe.png" alt="Obsidian Leggings" width="440" height="250">
 <img src="https://i.ibb.co/NrPK72p/Obsidian-Boots-Recipe.png" alt="Obsidian Boots" width="440" height="250">
+
 
 ## Emerald
 - ![Luck](https://i.ibb.co/Y0kbZfq/Luck.png) **Luck** bonus effect for full set 
@@ -90,6 +100,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/s6zmF5w/Emerald-Leggings-Recipe.png" alt="Emerald Helmet" width="440" height="250">
 <img src="https://i.ibb.co/1ftrKJm/Emerald-Boots-Recipe.png" alt="Emerald Helmet" width="440" height="250">
 
+
 ## Topaz
 - ![Haste](https://i.ibb.co/ygNKMsG/Haste.png) **Haste 2** bonus effect for full set
 ***
@@ -97,6 +108,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/FBHLPVz/Topaz-Chestplate-Recipe.png" alt="Topaz Helmet" width="440" height="250">
 <img src="https://i.ibb.co/Fn6wHWL/Topaz-Leggings-Recipe.png" alt="Topaz Helmet" width="440" height="250">
 <img src="https://i.ibb.co/KW4NhmG/Topaz-Boots-Recipe.png" alt="Topaz Helmet" width="440" height="250">
+
 
 ## Tourmaline
 - ![Regeneration](https://i.ibb.co/92zTyM4/Regeneration.png) **Regeneration** bonus effect for full set 
@@ -106,6 +118,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/TTqKRYZ/Tourmaline-Leggings-Recipe.png" alt="Tourmaline Helmet" width="440" height="250">
 <img src="https://i.ibb.co/tJbnXyK/Tourmaline-Boots-Recipe.png" alt="Tourmaline Helmet" width="440" height="250">
 
+
 ## Tanzanite
 - ![Speed](https://i.ibb.co/HDr8F7V/Speed.png) **Speed** bonus effect for full set 
 ***
@@ -113,6 +126,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/56bGLbs/Tanzanite-Chestplate-Recipe.png" alt="Tanzanite Helmet" width="440" height="250">
 <img src="https://i.ibb.co/SQBfFY4/Tanzanite-Leggings-Recipe.png" alt="Tanzanite Helmet" width="440" height="250">
 <img src="https://i.ibb.co/M9Mjxt7/Tanzanite-Boots-Recipe.png" alt="Tanzanite Helmet" width="440" height="250">
+
 
 ## Ruby
 - ![Fire-Resistance](https://i.ibb.co/df5QwWT/Fire-Resistance.png) **Fire Resistance** bonus effect for full set 
@@ -122,6 +136,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/QcMMPQY/Ruby-Leggings-Recipe.png" alt="Ruby Helmet" width="440" height="250">
 <img src="https://i.ibb.co/kmT3ZVL/Ruby-Boots-Recipe.png" alt="Ruby Helmet" width="440" height="250">
 
+
 ## Sapphire
 - ![Night-Vision](https://i.ibb.co/3vQHqH5/Night-Vision.png) **Night Vision** bonus effect for full set 
 ***
@@ -129,6 +144,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/xHnZPT6/Sapphire-Chestplate-Recipe.png" alt="Sapphire Helmet" width="440" height="250">
 <img src="https://i.ibb.co/LnDCWkR/Sapphire-Leggings-Recipes.png" alt="Sapphire Helmet" width="440" height="250">
 <img src="https://i.ibb.co/qnznN4Q/Sapphire-Boots-Recipe.png" alt="Sapphire Helmet" width="440" height="250">
+
 
 ## Moissanite
 - **Conduit Power** effect for full set 
@@ -138,6 +154,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/ygm5VKk/Moissanite-Leggings-Recipe.png" alt="Moissanite Helmet" width="440" height="250">
 <img src="https://i.ibb.co/qrmwmRz/Moissanite-Boots-Recipe.png" alt="Moissanite Helmet" width="440" height="250">
 
+
 ## Onyx
 - No bonus effect for full set
 ***
@@ -146,6 +163,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/kyNtDNg/Onyx-Leggings-Recipe.png" alt="Carbonado Helmet" width="440" height="250">
 <img src="https://i.ibb.co/p1gCK1N/Onyx-Boots-Recipe.png" alt="Carbonado Helmet" width="440" height="250">
 
+
 ## Turquoise
 - ![Water-Breathing](https://i.ibb.co/LNS4Ktm/Water-Breathing.png) ![Dolphin-s-Grace](https://i.ibb.co/8KMFt3P/Dolphin-s-Grace.png)  **Water Breathing** & **Dolphin's Grace** effect for full set 
 ***
@@ -153,6 +171,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 <img src="https://i.ibb.co/nRRcFpT/Turquoise-Chestplate-Recipe.png" alt="Turquoise Helmet" width="440" height="250">
 <img src="https://i.ibb.co/Vxn7M13/Turquoise-Leggings-Recipe.png" alt="Turquoise Helmet" width="440" height="250">
 <img src="https://i.ibb.co/CHD54FZ/Turquoise-Boots-Recipe.png" alt="Turquoise Helmet" width="440" height="250">
+
 
 ## Graphene
 - No effect for full set

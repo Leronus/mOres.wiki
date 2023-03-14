@@ -2,7 +2,7 @@
 <img src="https://i.ibb.co/FD1gbLV/Copper-Pickaxe.png" alt="Copper Pickaxe" width="440" height="250">
 <img src="https://i.ibb.co/cFF5G0s/Copper-Axe.png" alt="Copper Axe" width="440" height="250">
 <img src="https://i.ibb.co/YhDSS6G/Copper-Shovel.png" alt="Copper Shovel" width="440" height="250">
-<img src="https://i.ibb.co/6gSS43z/Copper-Hoe.png" alt="Copper Hoe" width="440" height="250">
+<img src="https://i.ibb.co/FXHwkB7/Copper-Hoe.png" alt="Copper Hoe" width="440" height="250">
 
 ## Tin
 ![Tin Pickaxe](https://i.ibb.co/TWWTFk8/Tin-Pickaxe-Recipe.png)

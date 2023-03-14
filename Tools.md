@@ -11,16 +11,16 @@
 <img src="https://i.ibb.co/54FBJvZ/Tin-Hoe-Recipe.png" alt="Tin Hoe" width="440" height="240">
 
 ## Bronze
-![Bronze Pickaxe](https://i.ibb.co/Rgx22dB/Bronze-Pickaxe-Recipe.png)
-![Bronze Axe](https://i.ibb.co/25jYFqg/Bronze-Axe-Recipe.png)
-![Bronze Shovel](https://i.ibb.co/M65Ct5C/Bronze-Shovel-Recipe.png)
-![Bronze Hoe](https://i.ibb.co/Q8Mgk7Q/Bronze-Hoe-Recipe.png)
+<img src="https://i.ibb.co/XSPYjWZ/Bronze-Pickaxe.png" alt="Bronze Pickaxe" width="440" height="220">
+<img src="https://i.ibb.co/vksX7kv/Bronze-Axe.png" alt="Bronze Axe" width="440" height="220">
+<img src="https://i.ibb.co/FH3xykT/Bronze-Shovel.png" alt="Bronze Shovel" width="440" height="220">
+<img src="https://i.ibb.co/CmTN71g/Bronze-Hoe.png" alt="Bronze Hoe" width="440" height="220">
 
 ## Silver
-![Silver Pickaxe](https://i.ibb.co/crddpN8/Silver-Pickaxe-Recipe.png)
-![Silver Axe](https://i.ibb.co/XLCJQ21/Silver-Axe-Recipe.png)
-![Silver Shovel](https://i.ibb.co/5xVWS3F/Silver-Shovel-Recipe.png)
-![Silver Hoe](https://i.ibb.co/7vDg4DM/Silver-Hoe-Recipe.png)
+<img src="https://i.ibb.co/svFDwpV/Silver-Pickaxe.png" alt="Silver Pickaxe" width="440" height="220">
+<img src="https://i.ibb.co/TkHhWHV/Silver-Axe.png" alt="Silver Axe" width="440" height="220">
+<img src="https://i.ibb.co/Brqcbxg/Silver-Shovel.png" alt="Silver Shovel" width="440" height="220">
+<img src="https://i.ibb.co/bzxpZG8/Silver-Hoe.png" alt="Silver Hoe" width="440" height="220">
 
 ## Sterling Silver
 ![Sterling Silver Pickaxe](https://i.ibb.co/Y2g1ZR3/Sterling-Silver-Pickaxe-Recipe.png)

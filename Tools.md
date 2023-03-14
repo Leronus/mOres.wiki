@@ -48,33 +48,33 @@
 
 ## Obsidian
 <img src="https://i.ibb.co/Bckptds/Obsidian-Pickaxe.png" alt="Obsidian Pickaxe" width="536" height="113">
-<img src="https://i.ibb.co/jwtV937/Amethyst-Axe.png" alt="Obsidian Axe" width="536" height="113">
-<img src="https://i.ibb.co/DfGR1L3/Amethyst-Shovel.png" alt="Obsidian Shovel" width="536" height="113">
-<img src="https://i.ibb.co/qyVGxHH/Amethyst-Hoe.png" alt="Obsidian Hoe" width="536" height="113">
+<img src="https://i.ibb.co/5rYGZrg/Obsidian-Axe.png" alt="Obsidian Axe" width="536" height="113">
+<img src="https://i.ibb.co/Px0MbnQ/Obsidian-Shovel.png" alt="Obsidian Shovel" width="536" height="113">
+<img src="https://i.ibb.co/3pSyJKc/Obsidian-Hoe.png" alt="Obsidian Hoe" width="536" height="113">
 
 ## Emerald
-![Emerald Pickaxe](https://i.ibb.co/mBHYSZn/Emerald-Pickaxe-Recipe.png)
-![Emerald Axe](https://i.ibb.co/TTLcsx2/Emerald-Axe-Recipe.png)
-![Emerald Shovel](https://i.ibb.co/rxTP62h/Emerald-Shovel-Recipe.png)
-![Emerald Hoe](https://i.ibb.co/XjJCMQd/Emerald-Hoe-Recipe.png)
+<img src="https://i.ibb.co/mBHYSZn/Emerald-Pickaxe-Recipe.png" alt="Emerald Pickaxe" width="440" height="240">
+<img src="https://i.ibb.co/TTLcsx2/Emerald-Axe-Recipe.png" alt="Emerald Axe" width="440" height="240">
+<img src="https://i.ibb.co/rxTP62h/Emerald-Shovel-Recipe.png" alt="Emerald Shovel" width="440" height="240">
+<img src="https://i.ibb.co/XjJCMQd/Emerald-Hoe-Recipe.png" alt="Emerald Hoe" width="440" height="240">
 
 ## Topaz
-![Topaz Pickaxe](https://i.ibb.co/7tSVbJv/Topaz-Pickaxe-Recipe.png)
-![Topaz Axe](https://i.ibb.co/YhFtQZ3/Topaz-Axe-Recipe.png)
-![Topaz Shovel](https://i.ibb.co/wCQwQwY/Topaz-Shovel-Recipe.png)
-![Topaz Hoe](https://i.ibb.co/qD3RQbt/Topaz-Hoe-Recipe.png)
+<img src="https://i.ibb.co/7tSVbJv/Topaz-Pickaxe-Recipe.png" alt="Topaz Pickaxe" width="440" height="240">
+<img src="https://i.ibb.co/YhFtQZ3/Topaz-Axe-Recipe.png" alt="Topaz Axe" width="440" height="240">
+<img src="https://i.ibb.co/wCQwQwY/Topaz-Shovel-Recipe.png" alt="Topaz Shovel" width="440" height="240">
+<img src="https://i.ibb.co/qD3RQbt/Topaz-Hoe-Recipe.png" alt="Topaz Hoe" width="440" height="240">
 
 ## Tourmaline
-![Tourmaline Pickaxe](https://i.ibb.co/nBVKyMS/Tourmaline-Pickaxe-Recipe.png)
-![Tourmaline Axe](https://i.ibb.co/9NwVQqL/Tourmaline-Axe-Recipe.png)
-![Tourmaline Shovel](https://i.ibb.co/nQj9GF2/Tourmaline-Shovel-Recipe.png)
-![Tourmaline Hoe](https://i.ibb.co/R2Xt75H/Tourmaline-Hoe-Recipe.png)
+<img src="https://i.ibb.co/nBVKyMS/Tourmaline-Pickaxe-Recipe.png" alt="Topaz Pickaxe" width="440" height="240">
+<img src="https://i.ibb.co/9NwVQqL/Tourmaline-Axe-Recipe.png" alt="Topaz Axe" width="440" height="240">
+<img src="https://i.ibb.co/nQj9GF2/Tourmaline-Shovel-Recipe.png" alt="Topaz Shovel" width="440" height="240">
+<img src="https://i.ibb.co/R2Xt75H/Tourmaline-Hoe-Recipe.png" alt="Topaz Hoe" width="440" height="240">
 
 ## Tanzanite
-![Tanzanite Pickaxe](https://i.ibb.co/dLDVxwv/Tanzanite-Pickaxe-Recipe.png)
-![Tanzanite Axe](https://i.ibb.co/yBnDWdC/Tanzanite-Axe-Recipe.png)
-![Tanzanite Shovel](https://i.ibb.co/BwF71DK/Tanzanite-Shovel-Recipe.png)
-![Tanzanite Hoe](https://i.ibb.co/r6ZTPg9/Tanzanite-Hoe-Recipe.png)
+<img src="https://i.ibb.co/xgR2gvX/Tanzanite-Pickaxe.png" alt="Tanzanite Pickaxe" width="440" height="220">
+<img src="https://i.ibb.co/NpxkFnT/Tanzanite-Axe.png" alt="Tanzanite Axe" width="440" height="220">
+<img src="https://i.ibb.co/LrFZrYV/Tanzanite-Shovel.png" alt="Tanzanite Shovel" width="440" height="220">
+<img src="https://i.ibb.co/h7yzdYQ/Tanzanite-Hoe.png" alt="Tanzanite Hoe" width="440" height="220">
 
 ## Ruby
 ![Ruby Pickaxe](https://i.ibb.co/PwS8TvW/Ruby-Pickaxe-Recipe.png)

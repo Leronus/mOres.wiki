@@ -69,10 +69,10 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 ## Amethyst
 - ![Slow-Falling](https://i.ibb.co/njjGNmr/Slow-Falling.png) **Slow falling** bonus effect for full set 
 ***
-![Amethyst Helmet](https://ibb.co/w6q39Q8)
-<img src="https://ibb.co/x2MKVSm/Amethyst-Chestplate.png" alt="Amethyst Helmet" width="440" height="250">
-<img src="https://ibb.co/0r26CNw/Amethyst-Leggings.png" alt="Amethyst Helmet" width="440" height="250">
-<img src="https://i.ibb.co/x2MdXRS/Amethyst-Boots.png" alt="Amethyst Helmet" width="440" height="250">
+<img src="https://i.ibb.co/zfgjy2C/Amethyst-Helmet.png" alt="Amethyst Helmet" width="440" height="250">
+<img src="https://i.ibb.co/yN8mLnh/Amethyst-Chestplate.png" alt="Amethyst Helmet" width="440" height="250">
+<img src="https://i.ibb.co/cQ3Z65m/Amethyst-Leggings.png" alt="Amethyst Helmet" width="440" height="250">
+<img src="https://i.ibb.co/bXx6Tgw/Amethyst-Boots.png" alt="Amethyst Helmet" width="440" height="250">
 
 ## Obsidian
 - **50% knockback resistance**

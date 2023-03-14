@@ -23,10 +23,10 @@
 <img src="https://i.ibb.co/bzxpZG8/Silver-Hoe.png" alt="Silver Hoe" width="440" height="220">
 
 ## Sterling Silver
-![Sterling Silver Pickaxe](https://i.ibb.co/Y2g1ZR3/Sterling-Silver-Pickaxe-Recipe.png)
-![Sterling Silver Axe](https://i.ibb.co/54XZTC0/Sterling-Silver-Axe-Recipe.png)
-![Sterling Silver Shovel](https://i.ibb.co/P1L5bS2/Sterling-Silver-Shovel-Recipe.png)
-![Sterling Silver Hoe](https://i.ibb.co/YQWdSwQ/Sterling-Silver-Hoe-Recipe.png)
+<img src="https://i.ibb.co/Y2g1ZR3/Sterling-Silver-Pickaxe-Recipe.png" alt="Sterling Silver Pickaxe" width="440" height="240">
+<img src="https://i.ibb.co/54XZTC0/Sterling-Silver-Axe-Recipe.png" alt="Sterling Silver Axe" width="440" height="240">
+<img src="https://i.ibb.co/P1L5bS2/Sterling-Silver-Shovel-Recipe.png" alt="Sterling Silver Shovel" width="440" height="240">
+<img src="https://i.ibb.co/YQWdSwQ/Sterling-Silver-Hoe-Recipe.png" alt="Sterling Silver Hoe" width="440" height="240">
 
 ## Cobalt
 ![Cobalt Pickaxe](https://i.ibb.co/WkVnYDr/Cobalt-Pickaxe-Recipe.png)

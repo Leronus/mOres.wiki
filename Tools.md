@@ -41,16 +41,16 @@
 <img src="https://i.ibb.co/fQzhkMz/Carbon-Steel-Hoe-Recipe.png" alt="Carbon Steel Hoe" width="440" height="240">
 
 ## Amethyst
-![Amethyst Pickaxe](https://i.ibb.co/ngPDsRR/Amethyst-Pickaxe-Recipe.png)
-![Amethyst Axe](https://i.ibb.co/5KB6Crc/Amethyst-Axe-Recipe.png)
-![Amethyst Shovel](https://i.ibb.co/P1YFGKg/Amethyst-Shovel-Recipe.png)
-![Amethyst Hoe](https://i.ibb.co/zrrMGWN/Amethyst-Hoe-Recipe.png)
+<img src="https://i.ibb.co/THFJZkS/Amethyst-Pickaxe.png" alt="Amethyst Pickaxe" width="440" height="220">
+<img src="https://i.ibb.co/jwtV937/Amethyst-Axe.png" alt="Amethyst Axe" width="440" height="220">
+<img src="https://i.ibb.co/DfGR1L3/Amethyst-Shovel.png" alt="Amethyst Shovel" width="440" height="220">
+<img src="https://i.ibb.co/qyVGxHH/Amethyst-Hoe.png" alt="Amethyst Hoe" width="440" height="220">
 
 ## Obsidian
-![Obsidian Pickaxe](https://i.ibb.co/G75QGFD/Obsidian-Pickaxe-Recipe.png)
-![Obsidian Axe](https://i.ibb.co/HCFPsgb/Obsidian-Axe-Recipe.png)
-![Obsidian Shovel](https://i.ibb.co/QDc3hSJ/Obsidian-Shovel-Recipe.png)
-![Obsidian Hoe](https://i.ibb.co/HVwZQ5V/Obsidian-Hoe-Recipe.png)
+<img src="https://i.ibb.co/Bckptds/Obsidian-Pickaxe.png" alt="Obsidian Pickaxe" width="536" height="113">
+<img src="https://i.ibb.co/jwtV937/Amethyst-Axe.png" alt="Obsidian Axe" width="536" height="113">
+<img src="https://i.ibb.co/DfGR1L3/Amethyst-Shovel.png" alt="Obsidian Shovel" width="536" height="113">
+<img src="https://i.ibb.co/qyVGxHH/Amethyst-Hoe.png" alt="Obsidian Hoe" width="536" height="113">
 
 ## Emerald
 ![Emerald Pickaxe](https://i.ibb.co/mBHYSZn/Emerald-Pickaxe-Recipe.png)

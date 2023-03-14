@@ -36,7 +36,7 @@
 ## Amethyst
 - Protection: 7
 ***
-![Amethyst Horse Armor](https://i.ibb.co/cwDrCVt/Amethyst-Horse-Armour-Recipe.png)
+![Amethyst Horse Armor](https://i.ibb.co/b2DW4S4/Amethyst-Horse-Armour.png)
 
 ## Obsidian
 - Protection: 9

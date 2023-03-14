@@ -5,10 +5,10 @@
 <img src="https://i.ibb.co/FXHwkB7/Copper-Hoe.png" alt="Copper Hoe" width="440" height="220">
 
 ## Tin
-![Tin Pickaxe](https://i.ibb.co/TWWTFk8/Tin-Pickaxe-Recipe.png)
-![Tin Axe](https://i.ibb.co/rxK7VGh/Tin-Axe-Recipe.png)
-![Tin Shovel](https://i.ibb.co/GsvKkFN/Tin-Shovel-Recipe.png)
-![Tin Hoe](https://i.ibb.co/54FBJvZ/Tin-Hoe-Recipe.png)
+<img src="https://i.ibb.co/TWWTFk8/Tin-Pickaxe-Recipe.png" alt="Tin Pickaxe" width="440" height="240">
+<img src="https://i.ibb.co/rxK7VGh/Tin-Axe-Recipe.png" alt="Tin Axe" width="440" height="220">
+<img src="https://i.ibb.co/GsvKkFN/Tin-Shovel-Recipe.png" alt="Tin Shovel" width="440" height="240">
+<img src="https://i.ibb.co/54FBJvZ/Tin-Hoe-Recipe.png" alt="Tin Hoe" width="440" height="240">
 
 ## Bronze
 ![Bronze Pickaxe](https://i.ibb.co/Rgx22dB/Bronze-Pickaxe-Recipe.png)

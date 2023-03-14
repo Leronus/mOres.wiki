@@ -6,7 +6,7 @@
 
 ## Tin
 <img src="https://i.ibb.co/TWWTFk8/Tin-Pickaxe-Recipe.png" alt="Tin Pickaxe" width="440" height="240">
-<img src="https://i.ibb.co/rxK7VGh/Tin-Axe-Recipe.png" alt="Tin Axe" width="440" height="220">
+<img src="https://i.ibb.co/rxK7VGh/Tin-Axe-Recipe.png" alt="Tin Axe" width="440" height="240">
 <img src="https://i.ibb.co/GsvKkFN/Tin-Shovel-Recipe.png" alt="Tin Shovel" width="440" height="240">
 <img src="https://i.ibb.co/54FBJvZ/Tin-Hoe-Recipe.png" alt="Tin Hoe" width="440" height="240">
 

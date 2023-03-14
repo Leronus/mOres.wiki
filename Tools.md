@@ -35,10 +35,10 @@
 <img src="https://i.ibb.co/fnT9r11/Cobalt-Hoe-Recipe.png" alt="Cobalt Hoe" width="440" height="240">
 
 ## Carbon Steel
-![Carbon Steel Pickaxe](https://i.ibb.co/DQ1xmLD/Carbon-Steel-Pickaxe-Recipe.png)
-![Carbon Steel Axe](https://i.ibb.co/j87n5MT/Carbon-Steel-Axe-Recipe.png)
-![Carbon Steel Shovel](https://i.ibb.co/SsNR16q/Carbon-Steel-Shovel-Recipe.png)
-![Carbon Steel Hoe](https://i.ibb.co/fQzhkMz/Carbon-Steel-Hoe-Recipe.png)
+<img src="https://i.ibb.co/DQ1xmLD/Carbon-Steel-Pickaxe-Recipe.png" alt="Carbon Steel Pickaxe" width="440" height="240">
+<img src="https://i.ibb.co/j87n5MT/Carbon-Steel-Axe-Recipe.png" alt="Carbon Steel Axe" width="440" height="240">
+<img src="https://i.ibb.co/SsNR16q/Carbon-Steel-Shovel-Recipe.png" alt="Carbon Steel Shovel" width="440" height="240">
+<img src="https://i.ibb.co/fQzhkMz/Carbon-Steel-Hoe-Recipe.png" alt="Carbon Steel Hoe" width="440" height="240">
 
 ## Amethyst
 ![Amethyst Pickaxe](https://i.ibb.co/ngPDsRR/Amethyst-Pickaxe-Recipe.png)

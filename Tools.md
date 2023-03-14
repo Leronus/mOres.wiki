@@ -29,10 +29,10 @@
 <img src="https://i.ibb.co/YQWdSwQ/Sterling-Silver-Hoe-Recipe.png" alt="Sterling Silver Hoe" width="440" height="240">
 
 ## Cobalt
-![Cobalt Pickaxe](https://i.ibb.co/WkVnYDr/Cobalt-Pickaxe-Recipe.png)
-![Cobalt Axe](https://i.ibb.co/2ZQQdwZ/Cobalt-Axe-Recipe.png)
-![Cobalt Shovel](https://i.ibb.co/BGGVDLF/Cobalt-Shovel-Recipe.png)
-![Cobalt Hoe](https://i.ibb.co/fnT9r11/Cobalt-Hoe-Recipe.png)
+<img src="https://i.ibb.co/WkVnYDr/Cobalt-Pickaxe-Recipe.png" alt="Cobalt Pickaxe" width="440" height="240">
+<img src="https://i.ibb.co/2ZQQdwZ/Cobalt-Axe-Recipe.png" alt="Cobalt Axe" width="440" height="240">
+<img src="https://i.ibb.co/BGGVDLF/Cobalt-Shovel-Recipe.png" alt="Cobalt Shovel" width="440" height="240">
+<img src="https://i.ibb.co/fnT9r11/Cobalt-Hoe-Recipe.png" alt="Cobalt Hoe" width="440" height="240">
 
 ## Carbon Steel
 ![Carbon Steel Pickaxe](https://i.ibb.co/DQ1xmLD/Carbon-Steel-Pickaxe-Recipe.png)

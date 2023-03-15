@@ -33,7 +33,7 @@
 
 ## Anthracite
 - A fuel that has 2.5x the burn time of coal
-<img src="https://i.ibb.co/WfHDDvT/Carbon-Mace-into-Nugget.png" alt="Anthracite example" width="650" height="220">
+<img src="https://i.ibb.co/WfHDDvT/Carbon-Mace-into-Nugget.png" alt="Anthracite example" width="650" height="320">
 
 
 # 1.16.5

@@ -17,10 +17,10 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 ## Copper ##
 - No bonus effect for full set
 ***
-<img src="https://i.ibb.co/Lkz3PYn/Copper-Helmet.png" alt="Copper Helmet" width="440" height="250">
-<img src="https://i.ibb.co/F6JQ4ys/Copper-Chestplate.png" alt="Copper Chestplate" width="440" height="250">
-<img src="https://i.ibb.co/C0hMdQn/Copper-Leggings.png" alt="Copper Leggings" width="440" height="250">
-<img src="https://i.ibb.co/44NT230/Copper-Boots.png" alt="Copper Boots" width="440" height="250">
+<img src="https://i.ibb.co/Lkz3PYn/Copper-Helmet.png" alt="Copper Helmet" width="440" height="220">
+<img src="https://i.ibb.co/F6JQ4ys/Copper-Chestplate.png" alt="Copper Chestplate" width="440" height="220">
+<img src="https://i.ibb.co/C0hMdQn/Copper-Leggings.png" alt="Copper Leggings" width="440" height="220">
+<img src="https://i.ibb.co/44NT230/Copper-Boots.png" alt="Copper Boots" width="440" height="220">
 
 
 
@@ -37,10 +37,10 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 ## Bronze
 - No bonus effect for full set
 ***
-<img src="https://i.ibb.co/nPCz1XF/Bronze-Helmet.png" alt="Bronze Helmet" width="440" height="250">
-<img src="https://i.ibb.co/6yMhGH5/Bronze-Chestplate.png" alt="Bronze Helmet" width="440" height="250">
-<img src="https://i.ibb.co/W5qXP4z/Bronze-Leggings.png" alt="Bronze Helmet" width="440" height="250">
-<img src="https://i.ibb.co/B4j99W8/Bronze-Boots.png" alt="Bronze Helmet" width="440" height="250">
+<img src="https://i.ibb.co/nPCz1XF/Bronze-Helmet.png" alt="Bronze Helmet" width="440" height="220">
+<img src="https://i.ibb.co/6yMhGH5/Bronze-Chestplate.png" alt="Bronze Helmet" width="440" height="220">
+<img src="https://i.ibb.co/W5qXP4z/Bronze-Leggings.png" alt="Bronze Helmet" width="440" height="220">
+<img src="https://i.ibb.co/B4j99W8/Bronze-Boots.png" alt="Bronze Helmet" width="440" height="220">
 
 
 

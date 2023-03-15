@@ -47,10 +47,10 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 ## Silver
 - No bonus effect for full set
 ***
-<img src="https://i.ibb.co/P4bmgT2/Silver-Helmet.png" alt="Silver Helmet" width="440" height="250">
-<img src="https://i.ibb.co/KwhTrLs/Silver-Chestplate.png" alt="Silver Helmet" width="440" height="250">
-<img src="https://i.ibb.co/XtGrXCz/Silver-Leggings.png" alt="Silver Helmet" width="440" height="250">
-<img src="https://i.ibb.co/LzJLdRd/Silver-Boots.png" alt="Silver Helmet" width="440" height="250">
+<img src="https://i.ibb.co/P4bmgT2/Silver-Helmet.png" alt="Silver Helmet" width="440" height="220">
+<img src="https://i.ibb.co/KwhTrLs/Silver-Chestplate.png" alt="Silver Helmet" width="440" height="220">
+<img src="https://i.ibb.co/XtGrXCz/Silver-Leggings.png" alt="Silver Helmet" width="440" height="220">
+<img src="https://i.ibb.co/LzJLdRd/Silver-Boots.png" alt="Silver Helmet" width="440" height="220">
 
 
 
@@ -67,10 +67,10 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 ## Cobalt
 - ![Haste](https://i.ibb.co/ygNKMsG/Haste.png) **Haste** bonus effect for full set
 ***
-<img src="https://i.ibb.co/8930cVF/Cobalt-Helmet.png" alt="Cobalt Helmet" width="440" height="250">
-<img src="https://i.ibb.co/vDpL5pt/Cobalt-Chestplate.png" alt="Cobalt Helmet" width="440" height="250">
-<img src="https://i.ibb.co/bHDcLtn/Cobalt-Leggings.png" alt="Cobalt Helmet" width="440" height="250">
-<img src="https://i.ibb.co/1qw2bQB/Cobalt-Boots.png" alt="Cobalt Helmet" width="440" height="250">
+<img src="https://i.ibb.co/8930cVF/Cobalt-Helmet.png" alt="Cobalt Helmet" width="440" height="220">
+<img src="https://i.ibb.co/vDpL5pt/Cobalt-Chestplate.png" alt="Cobalt Helmet" width="440" height="220">
+<img src="https://i.ibb.co/bHDcLtn/Cobalt-Leggings.png" alt="Cobalt Helmet" width="440" height="220">
+<img src="https://i.ibb.co/1qw2bQB/Cobalt-Boots.png" alt="Cobalt Helmet" width="440" height="220">
 
 
 

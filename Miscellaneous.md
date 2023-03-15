@@ -33,6 +33,7 @@
 
 ## Anthracite
 - A fuel that has 2.5x the burn time of coal
+- mOres also allows smelting metal tools and armor (e.g. carbon steel) back to nuggets. 
 <img src="https://i.ibb.co/WfHDDvT/Carbon-Mace-into-Nugget.png" alt="Anthracite example" width="450" height="320">
 
 

@@ -94,7 +94,7 @@
 ![Moissanite Shovel](https://i.ibb.co/1q1JDCX/Moissanite-Shovel-Recipe.png)
 ![Moissanite Hoe](https://i.ibb.co/qBPFrq5/Moissanite-Hoe-Recipe.png)
 
-## Carbonado
+## Onyx (1.19) / Carbonado (1.16)
 ![Carbonado Pickaxe](https://i.ibb.co/42hSdyf/Onyx-Pickaxe-Recipe.png)
 ![Carbonado Axe](https://i.ibb.co/L1YrgZm/Onyx-Axe-Recipe.png)
 ![Carbonado Shovel](https://i.ibb.co/hRZQGn9/Onyx-Shovel-Recipe.png)

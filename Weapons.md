@@ -27,16 +27,16 @@
 <img src="https://i.ibb.co/yPLGddN/Copper-Dagger.png" alt="Copper Dagger" width="220" height="120">
 
 ## Tin
-<img src="https://i.ibb.co/5cXYNVg/Tin-Sword-Recipe.png" alt="Tin Sword" width="210" height="120">
-<img src="https://i.ibb.co/sQy1ww6/Tin-Battleaxe-Recipe.png" alt="Tin Battleaxe" width="210" height="120">
-<img src="https://i.ibb.co/gZFYhNn/Tin-Mace-Recipe.png" alt="Tin Mace" width="210" height="120">
-<img src="https://i.ibb.co/hHb61Nx/Tin-Dagger-Recipe.png" alt="Tin Dagger" width="210" height="120">
+<img src="https://i.ibb.co/5cXYNVg/Tin-Sword-Recipe.png" alt="Tin Sword" width="220" height="130">
+<img src="https://i.ibb.co/sQy1ww6/Tin-Battleaxe-Recipe.png" alt="Tin Battleaxe" width="220" height="130">
+<img src="https://i.ibb.co/gZFYhNn/Tin-Mace-Recipe.png" alt="Tin Mace" width="220" height="130">
+<img src="https://i.ibb.co/hHb61Nx/Tin-Dagger-Recipe.png" alt="Tin Dagger" width="220" height="130">
 
 ## Bronze
-<img src="https://i.ibb.co/zN8zqWF/Bronze-Sword-Recipe.png" alt="Bronze Sword" width="210" height="120">
-<img src="https://i.ibb.co/fFQ9yKf/Bronze-Battleaxe-Recipe.png" alt="Bronze Battleaxe" width="210" height="120">
-<img src="https://i.ibb.co/vdkZ2kw/Bronze-Mace-Recipe.png" alt="Bronze Mace" width="210" height="120">
-<img src="https://i.ibb.co/r6T6YHJ/Bronze-Dagger-Recipe.png" alt="Bronze Dagger" width="210" height="120">
+<img src="https://i.ibb.co/CJRv3ZM/Bronze-Sword.png" alt="Bronze Sword" width="220" height="120">
+<img src="https://i.ibb.co/X5w9GVS/Bronze-Battle-Axe.png" alt="Bronze Battleaxe" width="220" height="120">
+<img src="https://i.ibb.co/2tXnpsd/Bronze-Mace.png" alt="Bronze Mace" width="220" height="120">
+<img src="https://i.ibb.co/mR4q46B/Bronze-Dagger.png" alt="Bronze Dagger" width="220" height="120">
 
 ## Silver
 - Silver weapons have Smite 2 applied automatically

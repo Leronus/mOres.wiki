@@ -11,7 +11,6 @@
 ## Metal Wire (1.19) / Chain (1.16)
 - Can be used to craft chainmail [armor](https://github.com/Leronus/mOres/wiki/Armor)
 <img src="https://i.ibb.co/pdkwJJx/Chain-Recipe.png" alt="Chain Recipe" width="440" height="220">
-***
 
 ## Bronze Apple
 - Gives haste & night vision potion effect

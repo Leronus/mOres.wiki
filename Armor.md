@@ -17,10 +17,10 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 ## Copper ##
 - No bonus effect for full set
 ***
-<img src="https://i.ibb.co/6HZVwLS/Copper-Helmet-Recipe.png" alt="Copper Helmet" width="440" height="250">
-<img src="https://i.ibb.co/q5FVCnj/Copper-Chestplate-Recipe.png" alt="Copper Chestplate" width="440" height="250">
-<img src="https://i.ibb.co/7YjrrCj/Copper-Leggings-Recipe.png" alt="Copper Leggings" width="440" height="250">
-<img src="https://i.ibb.co/sP233Dx/Copper-Boots-Recipe.png" alt="Copper Boots" width="440" height="250">
+<img src="https://i.ibb.co/Lkz3PYn/Copper-Helmet.png" alt="Copper Helmet" width="440" height="250">
+<img src="https://i.ibb.co/F6JQ4ys/Copper-Chestplate.png" alt="Copper Chestplate" width="440" height="250">
+<img src="https://i.ibb.co/C0hMdQn/Copper-Leggings.png" alt="Copper Leggings" width="440" height="250">
+<img src="https://i.ibb.co/44NT230/Copper-Boots.png" alt="Copper Boots" width="440" height="250">
 
 
 
@@ -37,20 +37,20 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 ## Bronze
 - No bonus effect for full set
 ***
-<img src="https://i.ibb.co/7N1hPtt/Bronze-Helmet-Recipe.png" alt="Bronze Helmet" width="440" height="250">
-<img src="https://i.ibb.co/sjhGS8k/Bronze-Chestplate-Recipe.png" alt="Bronze Helmet" width="440" height="250">
-<img src="https://i.ibb.co/F7cdgjc/Bronze-Leggings-Recipe.png" alt="Bronze Helmet" width="440" height="250">
-<img src="https://i.ibb.co/0B5YtVV/Bronze-Boots-Recipe.png" alt="Bronze Helmet" width="440" height="250">
+<img src="https://i.ibb.co/nPCz1XF/Bronze-Helmet.png" alt="Bronze Helmet" width="440" height="250">
+<img src="https://i.ibb.co/6yMhGH5/Bronze-Chestplate.png" alt="Bronze Helmet" width="440" height="250">
+<img src="https://i.ibb.co/W5qXP4z/Bronze-Leggings.png" alt="Bronze Helmet" width="440" height="250">
+<img src="https://i.ibb.co/B4j99W8/Bronze-Boots.png" alt="Bronze Helmet" width="440" height="250">
 
 
 
 ## Silver
 - No bonus effect for full set
 ***
-<img src="https://i.ibb.co/FV6PC1w/Silver-Helmet-Recipe.png" alt="Silver Helmet" width="440" height="250">
-<img src="https://i.ibb.co/WcjZwqC/Silver-Chestplate-Recipe.png" alt="Silver Helmet" width="440" height="250">
-<img src="https://i.ibb.co/0CgQyJJ/Silver-Leggings-Recipe.png" alt="Silver Helmet" width="440" height="250">
-<img src="https://i.ibb.co/nstF4xL/Silver-Boots-Recipe.png" alt="Silver Helmet" width="440" height="250">
+<img src="https://i.ibb.co/P4bmgT2/Silver-Helmet.png" alt="Silver Helmet" width="440" height="250">
+<img src="https://i.ibb.co/KwhTrLs/Silver-Chestplate.png" alt="Silver Helmet" width="440" height="250">
+<img src="https://i.ibb.co/XtGrXCz/Silver-Leggings.png" alt="Silver Helmet" width="440" height="250">
+<img src="https://i.ibb.co/LzJLdRd/Silver-Boots.png" alt="Silver Helmet" width="440" height="250">
 
 
 
@@ -67,10 +67,10 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 ## Cobalt
 - ![Haste](https://i.ibb.co/ygNKMsG/Haste.png) **Haste** bonus effect for full set
 ***
-<img src="https://i.ibb.co/Xbmr19s/Cobalt-Helmet-Recipe.png" alt="Cobalt Helmet" width="440" height="250">
-<img src="https://i.ibb.co/dMFcfwD/Cobalt-Chestplate.png" alt="Cobalt Helmet" width="440" height="250">
-<img src="https://i.ibb.co/YyR1Wyr/Cobalt-Leggings-Recipe.png" alt="Cobalt Helmet" width="440" height="250">
-<img src="https://i.ibb.co/LSmChQj/Cobalt-Boots-Recipe.png" alt="Cobalt Helmet" width="440" height="250">
+<img src="https://i.ibb.co/8930cVF/Cobalt-Helmet.png" alt="Cobalt Helmet" width="440" height="250">
+<img src="https://i.ibb.co/vDpL5pt/Cobalt-Chestplate.png" alt="Cobalt Helmet" width="440" height="250">
+<img src="https://i.ibb.co/bHDcLtn/Cobalt-Leggings.png" alt="Cobalt Helmet" width="440" height="250">
+<img src="https://i.ibb.co/1qw2bQB/Cobalt-Boots.png" alt="Cobalt Helmet" width="440" height="250">
 
 
 
@@ -87,9 +87,9 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 ## Amethyst
 - ![Slow-Falling](https://i.ibb.co/njjGNmr/Slow-Falling.png) **Slow falling** bonus effect for full set 
 ***
-<img src="https://i.ibb.co/zfgjy2C/Amethyst-Helmet.png" alt="Amethyst Helmet" width="440" height="220">
-<img src="https://i.ibb.co/yN8mLnh/Amethyst-Chestplate.png" alt="Amethyst Helmet" width="440" height="220">
-<img src="https://i.ibb.co/cQ3Z65m/Amethyst-Leggings.png" alt="Amethyst Helmet" width="440" height="220">
+<img src="https://i.ibb.co/yfWPYv1/Amethyst-Boots.png" alt="Amethyst Helmet" width="440" height="220">
+<img src="https://i.ibb.co/mRKdgHn/Amethyst-Chestplate.png" alt="Amethyst Helmet" width="440" height="220">
+<img src="https://i.ibb.co/nrK4rny/Amethyst-Leggings.png" alt="Amethyst Helmet" width="440" height="220">
 <img src="https://i.ibb.co/bXx6Tgw/Amethyst-Boots.png" alt="Amethyst Helmet" width="440" height="220">
 
 

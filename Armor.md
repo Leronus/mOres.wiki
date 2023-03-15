@@ -97,10 +97,10 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 ## Obsidian
 - **50% knockback resistance**
 ***
-<img src="https://i.ibb.co/K2kWyXJ/Obsidian-Helmet-Recipe.png" alt="Obsidian Helmet" width="440" height="250">
-<img src="https://i.ibb.co/SR2jR6S/Obsidian-Chestplace-Recipe.png" alt="Obsidian Chestplace" width="440" height="250">
-<img src="https://i.ibb.co/bvWd2Mw/Obsidian-Leggings-Recipe.png" alt="Obsidian Leggings" width="440" height="250">
-<img src="https://i.ibb.co/NrPK72p/Obsidian-Boots-Recipe.png" alt="Obsidian Boots" width="440" height="250">
+<img src="https://i.ibb.co/RDq4Wvt/Obsidian-Helmet.png" alt="Obsidian Helmet" width="536" height="113">
+<img src="https://i.ibb.co/h8SqVSt/Obsidian-Chestplate.png" alt="Obsidian Chestplate" width="536" height="113">
+<img src="https://i.ibb.co/zQ8VTPK/Obsidian-Leggings.png" alt="Obsidian Leggings" width="536" height="113">
+<img src="https://i.ibb.co/pybq6wk/Obsidian-Boots.png" alt="Obsidian Boots" width="536" height="113">
 
 
 
@@ -137,10 +137,10 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 ## Tanzanite
 - ![Speed](https://i.ibb.co/HDr8F7V/Speed.png) **Speed** bonus effect for full set 
 ***
-<img src="https://i.ibb.co/1T9GH1S/Tanzanite-Helmet-Recipe.png" alt="Tanzanite Helmet" width="440" height="250">
-<img src="https://i.ibb.co/56bGLbs/Tanzanite-Chestplate-Recipe.png" alt="Tanzanite Helmet" width="440" height="250">
-<img src="https://i.ibb.co/SQBfFY4/Tanzanite-Leggings-Recipe.png" alt="Tanzanite Helmet" width="440" height="250">
-<img src="https://i.ibb.co/M9Mjxt7/Tanzanite-Boots-Recipe.png" alt="Tanzanite Helmet" width="440" height="250">
+<img src="https://i.ibb.co/xjM9nZj/Tanzanite-Helmet.png" alt="Tanzanite Helmet" width="440" height="220">
+<img src="https://i.ibb.co/6tBHKzX/Tanzanite-Chestplate.png" alt="Tanzanite Helmet" width="440" height="220">
+<img src="https://i.ibb.co/rmTQzWL/Tanzanite-Leggings.png" alt="Tanzanite Helmet" width="440" height="220">
+<img src="https://i.ibb.co/SmhMLKy/Tanzanite-Boots.png" alt="Tanzanite Helmet" width="440" height="220">
 
 
 
@@ -167,20 +167,20 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 ## Moissanite
 - **Conduit Power** effect for full set 
 ***
-<img src="https://i.ibb.co/jyGLX0R/Moissanite-Helmet-Recipe.png" alt="Moissanite Helmet" width="440" height="250">
-<img src="https://i.ibb.co/12krg3P/Moissanite-Chestplate-Recipe.png" alt="Moissanite Helmet" width="440" height="250">
-<img src="https://i.ibb.co/ygm5VKk/Moissanite-Leggings-Recipe.png" alt="Moissanite Helmet" width="440" height="250">
-<img src="https://i.ibb.co/qrmwmRz/Moissanite-Boots-Recipe.png" alt="Moissanite Helmet" width="440" height="250">
+<img src="https://i.ibb.co/WPzCKHH/Moissanite-Helmet.png" alt="Moissanite Helmet" width="440" height="220">
+<img src="https://i.ibb.co/vqGt0Rh/Moissanite-Chestplate.png" alt="Moissanite Chestplate" width="440" height="220">
+<img src="https://i.ibb.co/m9xv9Gn/Moissanite-Leggings.png" alt="Moissanite Leggings" width="440" height="220">
+<img src="https://i.ibb.co/47kyG0r/Moissanite-Boots.png" alt="Moissanite Boots" width="440" height="220">
 
 
 
 ## Onyx
 - No bonus effect for full set
 ***
-<img src="https://i.ibb.co/74bxnsL/Onyx-Helmet-Recipe.png" alt="Carbonado Helmet" width="440" height="250">
-<img src="https://i.ibb.co/s1PY9v2/Onyx-Chestplate-Recipe.png" alt="Carbonado Helmet" width="440" height="250">
-<img src="https://i.ibb.co/kyNtDNg/Onyx-Leggings-Recipe.png" alt="Carbonado Helmet" width="440" height="250">
-<img src="https://i.ibb.co/p1gCK1N/Onyx-Boots-Recipe.png" alt="Carbonado Helmet" width="440" height="250">
+<img src="https://i.ibb.co/74bxnsL/Onyx-Helmet-Recipe.png" alt="Onyx Helmet" width="440" height="250">
+<img src="https://i.ibb.co/s1PY9v2/Onyx-Chestplate-Recipe.png" alt="Onyx Chestplate" width="440" height="250">
+<img src="https://i.ibb.co/kyNtDNg/Onyx-Leggings-Recipe.png" alt="Onyx Leggings" width="440" height="250">
+<img src="https://i.ibb.co/p1gCK1N/Onyx-Boots-Recipe.png" alt="Onyx Boots" width="440" height="250">
 
 
 

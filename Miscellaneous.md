@@ -29,7 +29,7 @@
 
 ## Flint & Steel
 - Steel ingot instead of iron ingot alternative
-<img src="https://i.ibb.co/Y3zrfj0/Flint-and-Steel-Recipe.png" alt="Flint and Steel" width="440" height="220">
+<img src="https://i.ibb.co/Y3zrfj0/Flint-and-Steel-Recipe.png" alt="Flint and Steel" width="440" height="250">
 
 ## Anthracite
 - A fuel that has 2.5x the burn time of coal

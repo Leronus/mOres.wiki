@@ -6,30 +6,31 @@
 ## Duck entity
 ![Cooked Duck Furnace](https://i.ibb.co/c8JP2sn/Cooked-Duck-Furnace.png)
 ![Cooked Duck Smoker](https://i.ibb.co/YtVK6Sv/Cooked-Duck-Smoker.png)
-***
+
 
 ## Metal Wire (1.19) / Chain (1.16)
 - Can be used to craft chainmail [armor](https://github.com/Leronus/mOres/wiki/Armor)
 <img src="https://i.ibb.co/pdkwJJx/Chain-Recipe.png" alt="Chain Recipe" width="440" height="220">
 
+
 ## Bronze Apple
 - Gives haste & night vision potion effect
 ![Bronze Apple Recipe](https://i.ibb.co/wRJCKwY/Bronze-Apple-Recipe.png)
-***
+
 
 ## Silver Apple
 - Gives strength potion effect
 ![Silver Apple Recipe](https://i.ibb.co/NW8vFS3/Silver-Apple-Recipe.png)
-***
+
 
 ## Flint & Steel
 - Steel ingot instead of iron ingot alternative
 ![Flint and Steel](https://i.ibb.co/Y3zrfj0/Flint-and-Steel-Recipe.png)
-***
+
 
 # 1.16.5
 ## Rooiekool (fuel/food)
 - Twice as effective fuel as coal
 - Gives high effect when eaten
-***
+
 ![Rooiekool Recipe](https://i.ibb.co/6sYTRMp/Rooiekool-Recipe.png)

@@ -1,7 +1,7 @@
 ## Copper
 - Protection: 3
 ***
-![Copper Horse Armor](https://i.ibb.co/THwKMBW/Copper-Horse-Armour-Recipe.png)
+![Copper Horse Armor](https://i.ibb.co/RT4xS49/Copper-Horse-Armour.png)
 
 ## Tin
 - Protection: 2
@@ -11,12 +11,12 @@
 ## Bronze
 - Protection: 4
 ***
-![Bronze Horse Armor](https://i.ibb.co/ctmkbB1/Bronze-Horse-Armour-Recipe.png)
+![Bronze Horse Armor](https://i.ibb.co/5RRYRPQ/Bronze-Horse-Armour.png)
 
 ## Silver
 - Protection: 5
 ***
-![Silver Horse Armor](https://i.ibb.co/g79Gpzh/Silver-Horse-Armour-Recipe.png)
+![Silver Horse Armor](https://i.ibb.co/hFRFfD1/Silver-Horse-Armour.png)
 
 ## Sterling Silver
 - Protection: 7
@@ -26,7 +26,7 @@
 ## Cobalt
 - Protection: 6
 ***
-![Cobalt Horse Armor](https://i.ibb.co/jfHbtJg/Cobalt-Horse-Armour-Recipe.png)
+![Cobalt Horse Armor](https://i.ibb.co/gMLLZrP/Cobalt-Horse-Armor.png)
 
 ## Carbon Steel
 - Protection: 8
@@ -41,7 +41,7 @@
 ## Obsidian
 - Protection: 9
 ***
-![Obsidian Horse Armor](https://i.ibb.co/fYCZBf6/Obsidian-Horse-Armour-Recipe.png)
+![Obsidian Horse Armor](https://i.ibb.co/w6rvB9w/Obsidian-Horse-Armour.png)
 
 ## Emerald
 - Protection: 8
@@ -56,12 +56,12 @@
 ## Tourmaline
 - Protection: 10
 ***
-![Tourmaline Horse Armor](https://i.ibb.co/ZHLwJC1/Tourmaline-Horse-Armour-Recipe.png)
+![Tourmaline Horse Armor](https://i.ibb.co/bJ7XBsX/Tourmaline-Horse-Armour.png)
 
 ## Tanzanite
 - Protection: 10
 ***
-![Tanzanite Horse Armor](https://i.ibb.co/D9BVkp3/Tanzanite-Horse-Armour-Recipe.png)
+![Tanzanite Horse Armor](https://i.ibb.co/DzH4Wdd/Tanzanite-Horse-Armour.png)
 
 ## Ruby
 - Protection: 12
@@ -76,7 +76,7 @@
 ## Moissanite
 - Protection: 13
 ***
-![Moissanite Horse Armor](https://i.ibb.co/ZN9rKwR/Moissanite-Horse-Armour-Recipe.png)
+![Moissanite Horse Armor](https://i.ibb.co/prcWFJC/Moissanite-Horse-Armour.png)
 
 ## Onyx (1.19) / Carbonado (1.16)
 - Protection: 14

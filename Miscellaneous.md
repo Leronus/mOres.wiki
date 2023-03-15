@@ -14,18 +14,26 @@
 
 
 ## Bronze Apple
-- Gives haste & night vision potion effect
-![Bronze Apple Recipe](https://i.ibb.co/wRJCKwY/Bronze-Apple-Recipe.png)
+- Gives a short regeneration effect and a speed effect
+<img src="https://i.ibb.co/3zj333P/Bronze-Apple.png" alt="Bronze Apple" width="440" height="220">
 
 
 ## Silver Apple
-- Gives strength potion effect
-![Silver Apple Recipe](https://i.ibb.co/NW8vFS3/Silver-Apple-Recipe.png)
+- Gives a short regeneration effect and a strength effect
+<img src="https://i.ibb.co/02pZVDt/Silver-Apple.png" alt="Silver Apple" width="440" height="220">
+
+## Cobalt Apple
+- Gives a medium regeneration effect and a haste 2 effect
+<img src="https://i.ibb.co/7pT57kh/Cobalt-Apple.png" alt="Cobalt Apple" width="440" height="220">
 
 
 ## Flint & Steel
 - Steel ingot instead of iron ingot alternative
 ![Flint and Steel](https://i.ibb.co/Y3zrfj0/Flint-and-Steel-Recipe.png)
+
+## Anthracite
+- A fuel that has 2.5x the burn time of coal
+<img src="https://i.ibb.co/WfHDDvT/Carbon-Mace-into-Nugget.png" alt="Anthracite example" width="440" height="220">
 
 
 # 1.16.5

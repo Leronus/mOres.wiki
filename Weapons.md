@@ -81,10 +81,10 @@
 <img src="https://i.ibb.co/wrHwhkQ/Amethyst-Dagger.png" alt="Amethyst Dagger" width="220" height="120">
 
 ## Obsidian
-<img src="https://i.ibb.co/S5RQFKx/Obsidian-Sword-Recipe.png" alt="Obsidian Sword" width="210" height="120">
-<img src="https://i.ibb.co/QCHbwn4/Obsidian-Battleaxe-Recipe.png" alt="Obsidian Battleaxe" width="210" height="120">
-<img src="https://i.ibb.co/48QqkdG/Obsidian-Mace-Recipe.png" alt="Obsidian Mace" width="210" height="120">
-<img src="https://i.ibb.co/h1s2pyB/Obsidian-Dagger-Recipe.png" alt="Obsidian Dagger" width="210" height="120">
+<img src="https://i.ibb.co/MSWGKdJ/Obsidian-Sword.png" alt="Obsidian Sword" width="536" height="113">
+<img src="https://i.ibb.co/b1qPP1h/Obsidian-Battle-Axe.png" alt="Obsidian Battleaxe" width="536" height="113">
+<img src="https://i.ibb.co/gSpw2Hc/Obsidian-Mace.png" alt="Obsidian Mace" width="536" height="113">
+<img src="https://i.ibb.co/4RwjcfJ/Obsidian-Dagger.png" alt="Obsidian Dagger" width="536" height="113">
 
 ## Emerald
 <img src="https://i.ibb.co/1vvKJw2/Emerald-Sword-Recipe.png" alt="Emerald Sword" width="220" height="130">

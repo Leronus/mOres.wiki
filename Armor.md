@@ -5,7 +5,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 
 
 ## Chainmail ##
-- No bonus effect for full set
+No bonus effect for full set
 ***
 <img src="https://i.ibb.co/VpL4WRw/Chain-Helmet-Recipe.png" alt="Chainmail Helmet" width="440" height="250">
 <img src="https://i.ibb.co/4ftsgt3/Chain-Chestplate-Recipe.png" alt="Chainmail Chestplate" width="440" height="250">
@@ -15,7 +15,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 
 
 ## Copper ##
-- No bonus effect for full set
+No bonus effect for full set
 ***
 <img src="https://i.ibb.co/Lkz3PYn/Copper-Helmet.png" alt="Copper Helmet" width="440" height="220">
 <img src="https://i.ibb.co/F6JQ4ys/Copper-Chestplate.png" alt="Copper Chestplate" width="440" height="220">
@@ -25,7 +25,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 
 
 ## Tin
-- Jump boost potion effect for full set ![Jump-Boost](https://i.ibb.co/gPqcKGk/Jump-Boost.png)
+Jump boost potion effect for full set ![Jump-Boost](https://i.ibb.co/gPqcKGk/Jump-Boost.png)
 ***
 <img src="https://i.ibb.co/TgzDJjJ/Tin-Helmet-Recipe.png" alt="Tin Helmet" width="440" height="250">
 <img src="https://i.ibb.co/MBRqX9b/Tin-Chestplate-Recipe.png" alt="Tin Chestplate" width="440" height="250">
@@ -35,7 +35,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 
 
 ## Bronze
-- No bonus effect for full set
+No bonus effect for full set
 ***
 <img src="https://i.ibb.co/nPCz1XF/Bronze-Helmet.png" alt="Bronze Helmet" width="440" height="220">
 <img src="https://i.ibb.co/6yMhGH5/Bronze-Chestplate.png" alt="Bronze Helmet" width="440" height="220">
@@ -45,7 +45,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 
 
 ## Silver
-- No bonus effect for full set
+No bonus effect for full set
 ***
 <img src="https://i.ibb.co/P4bmgT2/Silver-Helmet.png" alt="Silver Helmet" width="440" height="220">
 <img src="https://i.ibb.co/KwhTrLs/Silver-Chestplate.png" alt="Silver Helmet" width="440" height="220">
@@ -55,7 +55,7 @@ Below is a list of all the armors that can be created by mOres. If the armor has
 
 
 ## Sterling Silver
-- No bonus effect for full set
+No bonus effect for full set
 ***
 <img src="https://i.ibb.co/17ZsMmZ/Sterling-Silver-Helmet-Recipe.png" alt="Sterling Silver Helmet" width="440" height="250">
 <img src="https://i.ibb.co/wc2ftdQ/Sterling-Silver-Chestplate-Recipe.png" alt="Sterling Silver Helmet" width="440" height="250">

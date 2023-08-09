@@ -26,6 +26,6 @@
 ![Carbon Steel Ingot](https://i.ibb.co/dWhdhnR/Carbon-Steel-Ingot-Alloy-Recipe.png)
 
 ## Graphene
-- Turquoise Gem x Carbonado Gem
+- Turquoise Gem x Onyx Gem
 ***
 ![Graphene Gem](https://i.ibb.co/bH9GqN2/Graphene-Alloy-Recipe.png)

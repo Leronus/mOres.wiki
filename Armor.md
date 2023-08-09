@@ -65,7 +65,7 @@ No bonus effect for full set
 
 
 ## Cobalt
-- ![Haste](https://i.ibb.co/ygNKMsG/Haste.png) **Haste** bonus effect for full set
+![Haste](https://i.ibb.co/ygNKMsG/Haste.png) **Haste** bonus effect for full set
 ***
 <img src="https://i.ibb.co/8930cVF/Cobalt-Helmet.png" alt="Cobalt Helmet" width="440" height="220">
 <img src="https://i.ibb.co/vDpL5pt/Cobalt-Chestplate.png" alt="Cobalt Helmet" width="440" height="220">
@@ -75,7 +75,7 @@ No bonus effect for full set
 
 
 ## Carbon Steel
-- No bonus effect for full set
+No bonus effect for full set
 ***
 <img src="https://i.ibb.co/7nBwyNc/Carbon-Steel-Helmet-Recipe.png" alt="Carbon Steel Helmet" width="440" height="250">
 <img src="https://i.ibb.co/6mb2Wmp/Carbon-Steel-Chestplate-Recipe.png" alt="Carbon Steel Helmet" width="440" height="250">
@@ -85,7 +85,7 @@ No bonus effect for full set
 
 
 ## Amethyst
-- ![Slow-Falling](https://i.ibb.co/njjGNmr/Slow-Falling.png) **Slow falling** bonus effect for full set 
+![Slow-Falling](https://i.ibb.co/njjGNmr/Slow-Falling.png) **Slow falling** bonus effect for full set 
 ***
 <img src="https://i.ibb.co/yfWPYv1/Amethyst-Boots.png" alt="Amethyst Helmet" width="440" height="220">
 <img src="https://i.ibb.co/mRKdgHn/Amethyst-Chestplate.png" alt="Amethyst Helmet" width="440" height="220">
@@ -95,7 +95,7 @@ No bonus effect for full set
 
 
 ## Obsidian
-- **50% knockback resistance**
+**50% knockback resistance**
 ***
 <img src="https://i.ibb.co/RDq4Wvt/Obsidian-Helmet.png" alt="Obsidian Helmet" width="536" height="113">
 <img src="https://i.ibb.co/h8SqVSt/Obsidian-Chestplate.png" alt="Obsidian Chestplate" width="536" height="113">
@@ -105,7 +105,7 @@ No bonus effect for full set
 
 
 ## Emerald
-- ![Luck](https://i.ibb.co/Y0kbZfq/Luck.png) **Luck** bonus effect for full set 
+![Luck](https://i.ibb.co/Y0kbZfq/Luck.png) **Luck** bonus effect for full set 
 ***
 <img src="https://i.ibb.co/9w3d2L0/Emerald-Helmet-Recipe.png" alt="Emerald Helmet" width="440" height="250">
 <img src="https://i.ibb.co/gTZsGCT/Emerald-Chestplate-Recipe.png" alt="Emerald Helmet" width="440" height="250">
@@ -115,7 +115,7 @@ No bonus effect for full set
 
 
 ## Topaz
-- ![Haste](https://i.ibb.co/ygNKMsG/Haste.png) **Haste 2** bonus effect for full set
+![Haste](https://i.ibb.co/ygNKMsG/Haste.png) **Haste 2** bonus effect for full set
 ***
 <img src="https://i.ibb.co/5hW5YqJ/Topaz-Helmet-Recipe.png" alt="Topaz Helmet" width="440" height="250">
 <img src="https://i.ibb.co/FBHLPVz/Topaz-Chestplate-Recipe.png" alt="Topaz Helmet" width="440" height="250">
@@ -125,7 +125,7 @@ No bonus effect for full set
 
 
 ## Tourmaline
-- ![Regeneration](https://i.ibb.co/92zTyM4/Regeneration.png) **Regeneration** bonus effect for full set 
+![Regeneration](https://i.ibb.co/92zTyM4/Regeneration.png) **Regeneration** bonus effect for full set 
 ***
 <img src="https://i.ibb.co/TtpY1hW/Tourmaline-Helmet-Recipe.png" alt="Tourmaline Helmet" width="440" height="250">
 <img src="https://i.ibb.co/3BSztWn/Tourmaline-Chestplate.png" alt="Tourmaline Helmet" width="440" height="250">
@@ -135,7 +135,7 @@ No bonus effect for full set
 
 
 ## Tanzanite
-- ![Speed](https://i.ibb.co/HDr8F7V/Speed.png) **Speed** bonus effect for full set 
+![Speed](https://i.ibb.co/HDr8F7V/Speed.png) **Speed** bonus effect for full set 
 ***
 <img src="https://i.ibb.co/xjM9nZj/Tanzanite-Helmet.png" alt="Tanzanite Helmet" width="440" height="220">
 <img src="https://i.ibb.co/6tBHKzX/Tanzanite-Chestplate.png" alt="Tanzanite Helmet" width="440" height="220">
@@ -145,7 +145,7 @@ No bonus effect for full set
 
 
 ## Ruby
-- ![Fire-Resistance](https://i.ibb.co/df5QwWT/Fire-Resistance.png) **Fire Resistance** bonus effect for full set 
+![Fire-Resistance](https://i.ibb.co/df5QwWT/Fire-Resistance.png) **Fire Resistance** bonus effect for full set 
 ***
 <img src="https://i.ibb.co/fN8DsFk/Ruby-Helmet-Recipe.png" alt="Ruby Helmet" width="440" height="250">
 <img src="https://i.ibb.co/Nt2Mjyj/Ruby-Chestplate-Recipe.png" alt="Ruby Helmet" width="440" height="250">
@@ -155,7 +155,7 @@ No bonus effect for full set
 
 
 ## Sapphire
-- ![Night-Vision](https://i.ibb.co/3vQHqH5/Night-Vision.png) **Night Vision** bonus effect for full set 
+![Night-Vision](https://i.ibb.co/3vQHqH5/Night-Vision.png) **Night Vision** bonus effect for full set 
 ***
 <img src="https://i.ibb.co/K69gFMv/Sapphire-Helmet-Recipe.png" alt="Sapphire Helmet" width="440" height="250">
 <img src="https://i.ibb.co/xHnZPT6/Sapphire-Chestplate-Recipe.png" alt="Sapphire Helmet" width="440" height="250">
@@ -165,7 +165,7 @@ No bonus effect for full set
 
 
 ## Moissanite
-- **Conduit Power** effect for full set 
+**Conduit Power** effect for full set 
 ***
 <img src="https://i.ibb.co/WPzCKHH/Moissanite-Helmet.png" alt="Moissanite Helmet" width="440" height="220">
 <img src="https://i.ibb.co/vqGt0Rh/Moissanite-Chestplate.png" alt="Moissanite Chestplate" width="440" height="220">
@@ -175,7 +175,7 @@ No bonus effect for full set
 
 
 ## Onyx
-- No bonus effect for full set
+No bonus effect for full set
 ***
 <img src="https://i.ibb.co/74bxnsL/Onyx-Helmet-Recipe.png" alt="Onyx Helmet" width="440" height="250">
 <img src="https://i.ibb.co/s1PY9v2/Onyx-Chestplate-Recipe.png" alt="Onyx Chestplate" width="440" height="250">
@@ -185,7 +185,7 @@ No bonus effect for full set
 
 
 ## Turquoise
-- ![Water-Breathing](https://i.ibb.co/LNS4Ktm/Water-Breathing.png) ![Dolphin-s-Grace](https://i.ibb.co/8KMFt3P/Dolphin-s-Grace.png)  **Water Breathing** & **Dolphin's Grace** effect for full set 
+![Water-Breathing](https://i.ibb.co/LNS4Ktm/Water-Breathing.png) ![Dolphin-s-Grace](https://i.ibb.co/8KMFt3P/Dolphin-s-Grace.png)  **Water Breathing** & **Dolphin's Grace** effect for full set 
 ***
 <img src="https://i.ibb.co/gWJj40v/Turquoise-Helmet-Recipe.png" alt="Turquoise Helmet" width="440" height="250">
 <img src="https://i.ibb.co/nRRcFpT/Turquoise-Chestplate-Recipe.png" alt="Turquoise Helmet" width="440" height="250">
@@ -195,7 +195,7 @@ No bonus effect for full set
 
 
 ## Graphene
-- No effect for full set
+No effect for full set
 ***
 <img src="https://i.ibb.co/N3WT2QW/Graphene-Helmet-Recipe.png" alt="Graphene Helmet" width="440" height="250">
 <img src="https://i.ibb.co/CVdptc2/Graphene-Chestplate-Recipe.png" alt="Graphene Helmet" width="440" height="250">

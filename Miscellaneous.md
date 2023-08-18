@@ -1,4 +1,4 @@
-# 1.19.2 - 1.20.1
+# 1.18.2 - 1.20.1
 ## Duck entity
 ![Cooked Duck Furnace](https://i.ibb.co/c8JP2sn/Cooked-Duck-Furnace.png)
 ![Cooked Duck Smoker](https://i.ibb.co/YtVK6Sv/Cooked-Duck-Smoker.png)

@@ -60,9 +60,9 @@
 <img src="https://i.ibb.co/LQzD3PG/Moissanite-Block-Recipe.png" alt="Moissanite Block" width="210" height="120">
 <img src="https://i.ibb.co/SnkwSQH/Moissanite-Recipe.png" alt="Moissanite Gem" width="210" height="120">
 
-## Carbonado
-<img src="https://i.ibb.co/5TL8fqQ/Onyx-Block-Recipe.png" alt="Carbonado Block" width="210" height="120">
-<img src="https://i.ibb.co/cY74zVY/Onyx-Recipe-Needs-Fixing.png" alt="Carbonado Gem" width="210" height="120">
+## Onyx
+<img src="https://i.ibb.co/5TL8fqQ/Onyx-Block-Recipe.png" alt="Onyx Block" width="210" height="120">
+<img src="https://i.ibb.co/cY74zVY/Onyx-Recipe-Needs-Fixing.png" alt="Onyx Gem" width="210" height="120">
 
 ## Turquoise
 <img src="https://i.ibb.co/HKVc8L3/Turquoise-Block-Recipe.png" alt="Turquoise Block" width="210" height="120">

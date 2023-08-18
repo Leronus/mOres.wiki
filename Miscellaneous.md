@@ -1,10 +1,10 @@
-# 1.19.2
+# 1.19.2 - 1.20.1
 ## Duck entity
 ![Cooked Duck Furnace](https://i.ibb.co/c8JP2sn/Cooked-Duck-Furnace.png)
 ![Cooked Duck Smoker](https://i.ibb.co/YtVK6Sv/Cooked-Duck-Smoker.png)
 
 
-## Metal Wire (1.19) / Chain (1.16)
+## Metal Wire (1.19+) / Chain (1.16)
 - Can be used to craft chainmail [armor](https://github.com/Leronus/mOres/wiki/Armor)
 <img src="https://i.ibb.co/pdkwJJx/Chain-Recipe.png" alt="Chain Recipe" width="440" height="220">
 

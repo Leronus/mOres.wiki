@@ -1,9 +1,4 @@
 # 1.19.2
-## Alloy Furnace
-- Used to craft alloys (bronze/carbon_steel/sterling_silver/graphene)
-- Images coming soon
-
-
 ## Duck entity
 ![Cooked Duck Furnace](https://i.ibb.co/c8JP2sn/Cooked-Duck-Furnace.png)
 ![Cooked Duck Smoker](https://i.ibb.co/YtVK6Sv/Cooked-Duck-Smoker.png)

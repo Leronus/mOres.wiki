@@ -1,5 +1,5 @@
 # Tier system
-## 1.19.2
+## 1.18 / 1.19 / 1.20
 0. Wood ![Wood](https://i.ibb.co/619H1cD/oak-planks.png), Tin ![Tin Ingot](https://i.ibb.co/xGtz5Kr/tin-ingot.png), Gold ![Gold Ingot](https://i.ibb.co/1fGF8YZ/gold-ingot.png)
 1. Copper ![Copper Ingot](https://i.ibb.co/8mfHmwy/copper-ingot.png), Stone ![Cobblestone](https://i.ibb.co/vkKTh3L/cobblestone.png)
 2. Silver ![Silver Ingot](https://i.ibb.co/WWKGVg7/silver-ingot.png), Bronze ![Bronze Ingot](https://i.ibb.co/ZgCczFk/bronze-ingot.png), Iron ![Iron Ingot](https://i.ibb.co/yQKG4tv/iron-ingot.png), Sterling Silver ![Sterling Silver Ingot](https://i.ibb.co/LJTzRYD/sterling-ingot.png), Cobalt ![Cobalt Ingot](https://i.ibb.co/HgNMqG7/cobalt-ingot.png), Amethyst ![Amethyst Shard](https://i.ibb.co/26RNGTg/amethyst-gem.png), Carbon Steel ![Carbon Steel Ingot](https://i.ibb.co/ySPx6DK/steel-ingot.png), Emerald![Emerald](https://i.ibb.co/bbxhSkn/emerald.png), Topaz![Topaz Gem](https://i.ibb.co/KsTSRK8/topaz-gem.png), Tourmaline![Tourmaline Gem](https://i.ibb.co/92T4xXX/tourmaline-gem.png)

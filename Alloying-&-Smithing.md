@@ -32,6 +32,7 @@ Turquoise Gem x Onyx Gem
 
 ## Obsidian Smithing
 Fuel x Obsidian
+- Obsidian Ingot is obtained by blasting Obsidian in a Blast Furnace
 ***
 - Image is to be replaced (W.I.P.)
 ![Obsidian Ingot](https://i.ibb.co/bH9GqN2/Graphene-Alloy-Recipe.png)

@@ -1,6 +1,6 @@
 # Welcome to the mOres wiki!
 
-On this page you can find all information regarding _mOres_.
+On this page you can find all information regarding mOres.
 
 Below you may find all the **recipes**.
 

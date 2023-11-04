@@ -1,5 +1,7 @@
 # Version Differences
 
+All changes implemented in older versions (e.g. 1.18) are also present in newer versions (e.g. 1.20) unless specified otherwise.
+
 ## 1.20.2
 
 - Alloy Furnace replaced by Alloy Smithing Templates

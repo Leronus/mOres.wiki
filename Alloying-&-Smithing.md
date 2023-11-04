@@ -5,7 +5,7 @@
 - Gunpowder
 
 ## Alloy Furnace
-8 Tin Ingot + 1 Furnace
+- An Alloy Furnace is obtained by crafting 8 Tin Ingot + 1 Furnace
 ***
 ![Alloy Furnace](https://i.ibb.co/nRJYwCQ/Alloy-Furnace-Recipe.png)
 

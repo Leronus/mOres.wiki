@@ -1,4 +1,4 @@
-# 1.18.2+
+# 1.18 - 1.20
 ## Copper
 ![Copper Shield](https://i.ibb.co/YD5QrsQ/Copper-Shield.png)
 

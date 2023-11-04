@@ -1,6 +1,8 @@
 # Welcome to the mOres wiki!
 
-On this page you can find all information regarding mOres.
+On this page you can find all information regarding _mOres_.
+
+Below you may find all the **recipes**.
 
 * [Alloys](https://github.com/Leronus/mOres/wiki/Alloys)
 * [Armor](https://github.com/Leronus/mOres/wiki/Armor)

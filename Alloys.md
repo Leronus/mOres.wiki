@@ -5,7 +5,7 @@
 - Gunpowder
 
 ## Alloy Furnace
-8x Tin Ingot + 1x Furnace
+8 Tin Ingot + 1 Furnace
 ***
 ![Alloy Furnace](https://i.ibb.co/nRJYwCQ/Alloy-Furnace-Recipe.png)
 

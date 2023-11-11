@@ -18,7 +18,9 @@
 
 ## Silver
 <img src="https://i.ibb.co/yXYrGQ7/Raw-Silver-Recipe.png" alt="Raw Silver" width="210" height="120">
-<img src="https://i.ibb.co/G0c8qN9/Raw-Silver-Block.png" alt="Raw Silver Block" width="210" height="120">
+<img src="https://i.ibb.co/WW1jH5n/Raw-Block-of-Silver-Recipe.png" alt="Raw Silver Block" width="210" height="120">
+<img src="https://i.ibb.co/k0L203n/Silver-Nugget-Recipe.png" alt="Silver Ingot to Silver Nugget" width="210" height="120">
+<img src="https://i.ibb.co/5BrQf4H/Raw-Silver-Recipe.png" alt="Raw Silver Block to Raw Silver" width="210" height="120">
 <img src="https://i.ibb.co/rc2GVKS/Silver-Block-Recipe.png" alt="Silver Block" width="210" height="120">
 <img src="https://i.ibb.co/BBMTB9r/Silver-Ingot-Recipe-2.png" alt="Silver Ingot" width="210" height="120">
 <img src="https://i.ibb.co/pvqqntK/Silver-Ingot-Recipe.png" alt="Silver Ingot 2" width="210" height="120">

@@ -34,9 +34,9 @@
 
 ## Metals
 - Smelt any metal mOres tool 
-<img src="https://i.ibb.co/1G0h4Tm/Silver-Block-Smelting-Recipe.png" alt="Raw Silver Block to Silver Block" width="450" height="320">
-<img src="https://i.ibb.co/RStT4zX/Silver-Ingot-Smelting-Recipe-1.png" alt="Raw Silver and Nether Silver Ore to Silver Ingot" width="450" height="320">
-<img src="https://i.ibb.co/SNm14ck/Silver-Nugget-Smelting-Recipe.png" alt="Silver Dagger to Silver Nugget" width="450" height="320">
+<img src="https://i.ibb.co/1G0h4Tm/Silver-Block-Smelting-Recipe.png" alt="Raw Silver Block to Silver Block" width="210" height="110">
+<img src="https://i.ibb.co/RStT4zX/Silver-Ingot-Smelting-Recipe-1.png" alt="Raw Silver and Nether Silver Ore to Silver Ingot" width="210" height="220">
+<img src="https://i.ibb.co/SNm14ck/Silver-Nugget-Smelting-Recipe.png" alt="Silver Dagger to Silver Nugget" width="210" height="110">
 
 # 1.16.5
 ## Rooiekool (fuel/food)

@@ -9,7 +9,7 @@
 ![Bronze Shield](https://i.ibb.co/ngZCLMR/Bronze-Shield.png)
 
 ## Silver
-![Silver Shield](https://i.ibb.co/Lx5KXDN/Silver-Shield.png)
+![Silver Shield](https://i.ibb.co/t4fFjCT/Silver-Shield-Recipe.png)
 
 ## Sterling Silver
 ![Sterling Silver Shield](https://i.ibb.co/HDx9cL0/Sterling-Silver-Shield.png)

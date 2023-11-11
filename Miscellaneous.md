@@ -16,7 +16,7 @@
 
 ## Silver Apple
 - Gives a short regeneration effect and a strength effect
-<img src="https://i.ibb.co/02pZVDt/Silver-Apple.png" alt="Silver Apple" width="440" height="220">
+<img src="https://i.ibb.co/HDWTy5w/Silver-Apple-Recipe.png" alt="Silver Apple" width="440" height="220">
 
 ## Cobalt Apple
 - Gives a medium regeneration effect and a haste 2 effect

@@ -39,7 +39,7 @@
 ![Tanzanite Shield](https://i.ibb.co/CB5SWfB/Tanzanite-Shield.png)
 
 ## Ruby
-![Ruby Shield](https://i.ibb.co/gJfKpqZ/Ruby-Shield.png)
+![Ruby Shield](https://i.ibb.co/VBh7LHF/Ruby-Shield-Recipe.png)
 
 ## Sapphire
 ![Sapphire Shield](https://i.ibb.co/1btB7qX/Sapphire-Shield.png)

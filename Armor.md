@@ -47,10 +47,10 @@ No bonus effect for full set
 ## Silver
 No bonus effect for full set
 ***
-<img src="https://i.ibb.co/P4bmgT2/Silver-Helmet.png" alt="Silver Helmet" width="440" height="220">
-<img src="https://i.ibb.co/KwhTrLs/Silver-Chestplate.png" alt="Silver Helmet" width="440" height="220">
-<img src="https://i.ibb.co/XtGrXCz/Silver-Leggings.png" alt="Silver Helmet" width="440" height="220">
-<img src="https://i.ibb.co/LzJLdRd/Silver-Boots.png" alt="Silver Helmet" width="440" height="220">
+<img src="https://i.ibb.co/8g8VYCh/Silver-Helmet-Recipe.png" alt="Silver Helmet" width="440" height="220">
+<img src="https://i.ibb.co/0yHJj4q/Silver-Chestplate-Recipe.png" alt="Silver Helmet" width="440" height="220">
+<img src="https://i.ibb.co/Qn1qCps/Silver-Leggings-Recipe.png" alt="Silver Helmet" width="440" height="220">
+<img src="https://i.ibb.co/fkcbVpd/Silver-Boots-Recipe.png" alt="Silver Helmet" width="440" height="220">
 
 
 
@@ -137,10 +137,10 @@ No bonus effect for full set
 ## Tanzanite
 ![Speed](https://i.ibb.co/HDr8F7V/Speed.png) **Speed** bonus effect for full set 
 ***
-<img src="https://i.ibb.co/xjM9nZj/Tanzanite-Helmet.png" alt="Tanzanite Helmet" width="440" height="220">
-<img src="https://i.ibb.co/6tBHKzX/Tanzanite-Chestplate.png" alt="Tanzanite Helmet" width="440" height="220">
-<img src="https://i.ibb.co/rmTQzWL/Tanzanite-Leggings.png" alt="Tanzanite Helmet" width="440" height="220">
-<img src="https://i.ibb.co/SmhMLKy/Tanzanite-Boots.png" alt="Tanzanite Helmet" width="440" height="220">
+<img src="https://i.ibb.co/1qD84QW/Tanzanite-Helmet-Recipe.png" alt="Tanzanite Helmet" width="440" height="220">
+<img src="https://i.ibb.co/74FT0qt/Tanzanite-Chestplate-Recipe.png" alt="Tanzanite Helmet" width="440" height="220">
+<img src="https://i.ibb.co/G9sz5wK/Tanzanite-Leggings-Recipe.png" alt="Tanzanite Helmet" width="440" height="220">
+<img src="https://i.ibb.co/W3GxfQ2/Tanzanite-Boots-Recipe.png" alt="Tanzanite Helmet" width="440" height="220">
 
 
 

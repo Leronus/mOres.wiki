@@ -147,10 +147,10 @@ No bonus effect for full set
 ## Ruby
 ![Fire-Resistance](https://i.ibb.co/df5QwWT/Fire-Resistance.png) **Fire Resistance** bonus effect for full set 
 ***
-<img src="https://i.ibb.co/khqCKVX/Ruby-Helmet-Recipe.png" alt="Ruby Helmet" width="440" height="240">
-<img src="https://i.ibb.co/XkwYq7Y/Ruby-Chestplate-Recipe.png" alt="Ruby Helmet" width="440" height="240">
-<img src="https://i.ibb.co/SK2WSzW/Ruby-Leggings-Recipe.png" alt="Ruby Helmet" width="440" height="240">
-<img src="https://i.ibb.co/wgt7wNr/Ruby-Boots-Recipe.png" alt="Ruby Helmet" width="440" height="240">
+<img src="https://i.ibb.co/khqCKVX/Ruby-Helmet-Recipe.png" alt="Ruby Helmet" width="440" height="220">
+<img src="https://i.ibb.co/XkwYq7Y/Ruby-Chestplate-Recipe.png" alt="Ruby Helmet" width="440" height="220">
+<img src="https://i.ibb.co/SK2WSzW/Ruby-Leggings-Recipe.png" alt="Ruby Helmet" width="440" height="220">
+<img src="https://i.ibb.co/wgt7wNr/Ruby-Boots-Recipe.png" alt="Ruby Helmet" width="440" height="220">
 
 
 
@@ -187,10 +187,10 @@ No bonus effect for full set
 ## Turquoise
 ![Water-Breathing](https://i.ibb.co/LNS4Ktm/Water-Breathing.png) ![Dolphin-s-Grace](https://i.ibb.co/8KMFt3P/Dolphin-s-Grace.png)  **Water Breathing** & **Dolphin's Grace** effect for full set 
 ***
-<img src="https://i.ibb.co/wS76k65/Turqoise-Helmet-Recipe.png" alt="Turquoise Helmet" width="440" height="240">
-<img src="https://i.ibb.co/S0X8YN4/Turqoise-Chestplate-Recipe.png" alt="Turquoise Helmet" width="440" height="240">
-<img src="https://i.ibb.co/z5VjVqm/Turqoise-Leggings-Recipe.png" alt="Turquoise Helmet" width="440" height="240">
-<img src="https://i.ibb.co/vXvQHzR/Turqoise-Boots-Recipe.png" alt="Turquoise Helmet" width="440" height="240">
+<img src="https://i.ibb.co/wS76k65/Turqoise-Helmet-Recipe.png" alt="Turquoise Helmet" width="440" height="220">
+<img src="https://i.ibb.co/S0X8YN4/Turqoise-Chestplate-Recipe.png" alt="Turquoise Helmet" width="440" height="220">
+<img src="https://i.ibb.co/z5VjVqm/Turqoise-Leggings-Recipe.png" alt="Turquoise Helmet" width="440" height="220">
+<img src="https://i.ibb.co/vXvQHzR/Turqoise-Boots-Recipe.png" alt="Turquoise Helmet" width="440" height="220">
 
 
 

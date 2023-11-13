@@ -53,22 +53,22 @@
 <img src="https://i.ibb.co/3pSyJKc/Obsidian-Hoe.png" alt="Obsidian Hoe" width="536" height="113">
 
 ## Emerald
-<img src="https://i.ibb.co/0jFjn1w/Emerald-Pickaxe-Recipe.png" alt="Emerald Pickaxe" width="440" height="240">
-<img src="https://i.ibb.co/7N4yS3Z/Emerald-Axe-Recipe.png" alt="Emerald Axe" width="440" height="240">
-<img src="https://i.ibb.co/vqndSz3/Emerald-Shovel-Recipe.png" alt="Emerald Shovel" width="440" height="240">
-<img src="https://i.ibb.co/hYGMnY0/Emerald-Hoe-Recipe.png" alt="Emerald Hoe" width="440" height="240">
+<img src="https://i.ibb.co/0jFjn1w/Emerald-Pickaxe-Recipe.png" alt="Emerald Pickaxe" width="440" height="220">
+<img src="https://i.ibb.co/7N4yS3Z/Emerald-Axe-Recipe.png" alt="Emerald Axe" width="440" height="220">
+<img src="https://i.ibb.co/vqndSz3/Emerald-Shovel-Recipe.png" alt="Emerald Shovel" width="440" height="220">
+<img src="https://i.ibb.co/hYGMnY0/Emerald-Hoe-Recipe.png" alt="Emerald Hoe" width="440" height="220">
 
 ## Topaz
-<img src="https://i.ibb.co/DLy3q3n/Topaz-Pickaxe-Recipe.png" alt="Topaz Pickaxe" width="440" height="240">
-<img src="https://i.ibb.co/nQksznd/Topaz-Axe-Recipe.png" alt="Topaz Axe" width="440" height="240">
-<img src="https://i.ibb.co/bLCJJJr/Topaz-Shovel-Recipe.png" alt="Topaz Shovel" width="440" height="240">
-<img src="https://i.ibb.co/ZBhYWQW/Topaz-Hoe-Recipe.png" alt="Topaz Hoe" width="440" height="240">
+<img src="https://i.ibb.co/DLy3q3n/Topaz-Pickaxe-Recipe.png" alt="Topaz Pickaxe" width="440" height="220">
+<img src="https://i.ibb.co/nQksznd/Topaz-Axe-Recipe.png" alt="Topaz Axe" width="440" height="220">
+<img src="https://i.ibb.co/bLCJJJr/Topaz-Shovel-Recipe.png" alt="Topaz Shovel" width="440" height="220">
+<img src="https://i.ibb.co/ZBhYWQW/Topaz-Hoe-Recipe.png" alt="Topaz Hoe" width="440" height="220">
 
 ## Tourmaline
-<img src="https://i.ibb.co/Ld7ZNdf/Tourmaline-Pickaxe-Recipe.png" alt="Topaz Pickaxe" width="440" height="240">
-<img src="https://i.ibb.co/2NXw6RZ/Tourmaline-Axe-Recipe.png" alt="Topaz Axe" width="440" height="240">
-<img src="https://i.ibb.co/kJfctyq/Tourmaline-Shovel-Recipe.png" alt="Topaz Shovel" width="440" height="240">
-<img src="https://i.ibb.co/d4zKDDg/Tourmaline-Hoe-Recipe.png" alt="Topaz Hoe" width="440" height="240">
+<img src="https://i.ibb.co/Ld7ZNdf/Tourmaline-Pickaxe-Recipe.png" alt="Topaz Pickaxe" width="440" height="220">
+<img src="https://i.ibb.co/2NXw6RZ/Tourmaline-Axe-Recipe.png" alt="Topaz Axe" width="440" height="220">
+<img src="https://i.ibb.co/kJfctyq/Tourmaline-Shovel-Recipe.png" alt="Topaz Shovel" width="440" height="220">
+<img src="https://i.ibb.co/d4zKDDg/Tourmaline-Hoe-Recipe.png" alt="Topaz Hoe" width="440" height="220">
 
 ## Tanzanite
 <img src="https://i.ibb.co/vQm2FKN/Tanzanite-Pickaxe-Recipe.png" alt="Tanzanite Pickaxe" width="440" height="220">

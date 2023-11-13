@@ -16,7 +16,7 @@
 ## Silver
 - Protection: 5
 ***
-![Silver Horse Armor](https://i.ibb.co/hFRFfD1/Silver-Horse-Armour.png)
+![Silver Horse Armor](https://i.ibb.co/qm0M3Bm/Silver-Horse-Armour-Recipe.png)
 
 ## Sterling Silver
 - Protection: 7

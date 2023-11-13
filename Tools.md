@@ -95,10 +95,10 @@
 <img src="https://i.ibb.co/GPFDb7w/Moissanite-Hoe-Recipe.png" alt="Moissanite Hoe" width="440" height="220">
 
 ## Onyx (1.19) / Carbonado (1.16)
-![Carbonado Pickaxe](https://i.ibb.co/42hSdyf/Onyx-Pickaxe-Recipe.png)
-![Carbonado Axe](https://i.ibb.co/L1YrgZm/Onyx-Axe-Recipe.png)
-![Carbonado Shovel](https://i.ibb.co/hRZQGn9/Onyx-Shovel-Recipe.png)
-![Carbonado Hoe](https://i.ibb.co/rb5XNYq/Onyx-Hoe-Recipe.png)
+<img src="https://i.ibb.co/42hSdyf/Onyx-Pickaxe-Recipe.png" alt="Onyx Pickaxe" width="440" height="240">
+<img src="https://i.ibb.co/L1YrgZm/Onyx-Axe-Recipe.png" alt="Onyx Axe" width="440" height="240">
+<img src="https://i.ibb.co/hRZQGn9/Onyx-Shovel-Recipe.png" alt="Onyx Shovel" width="440" height="240">
+<img src="https://i.ibb.co/rb5XNYq/Onyx-Hoe-Recipe.png" alt="Onyx Hoe" width="440" height="240">
 
 ## Turquoise
 <img src="https://i.ibb.co/VW69D9n/Turqoise-Pickaxe-Recipe.png" alt="Turquoise Pickaxe" width="440" height="220">

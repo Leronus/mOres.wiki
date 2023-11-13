@@ -107,8 +107,8 @@
 <img src="https://i.ibb.co/X7qd1wV/Turqoise-Hoe-Recipe.png" alt="Turquoise Hoe" width="440" height="220">
 
 ## Graphene
-![Graphene Pickaxe](https://i.ibb.co/Qc8nKSr/Graphene-Pickaxe-Recipe.png)
-![Graphene Axe](https://i.ibb.co/ph72jK5/Graphene-Axe-Recipe.png)
-![Graphene Shovel](https://i.ibb.co/BVK4nDX/Graphene-Shovel-Recipe.png)
-![Graphene Hoe](https://i.ibb.co/j5hRzWB/Graphene-Hoe-Recipe.png)
+<img src="https://i.ibb.co/Qc8nKSr/Graphene-Pickaxe-Recipe.png" alt="Graphene Pickaxe" width="440" height="240">
+<img src="https://i.ibb.co/ph72jK5/Graphene-Axe-Recipe.png" alt="Graphene Axe" width="440" height="240">
+<img src="https://i.ibb.co/BVK4nDX/Graphene-Shovel-Recipe.png" alt="Graphene Shovel" width="440" height="240">
+<img src="https://i.ibb.co/j5hRzWB/Graphene-Hoe-Recipe.png" alt="Graphene Hoe" width="440" height="240">
 

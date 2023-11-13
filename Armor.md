@@ -87,10 +87,10 @@ No bonus effect for full set
 ## Amethyst
 ![Slow-Falling](https://i.ibb.co/njjGNmr/Slow-Falling.png) **Slow falling** bonus effect for full set 
 ***
-<img src="https://i.ibb.co/yfWPYv1/Amethyst-Boots.png" alt="Amethyst Helmet" width="440" height="220">
-<img src="https://i.ibb.co/mRKdgHn/Amethyst-Chestplate.png" alt="Amethyst Helmet" width="440" height="220">
-<img src="https://i.ibb.co/nrK4rny/Amethyst-Leggings.png" alt="Amethyst Helmet" width="440" height="220">
-<img src="https://i.ibb.co/bXx6Tgw/Amethyst-Boots.png" alt="Amethyst Helmet" width="440" height="220">
+<img src="https://i.ibb.co/RS4Ysx0/Amethyst-Helmet.png" alt="Amethyst Helmet" width="440" height="220">
+<img src="https://i.ibb.co/mRKdgHn/Amethyst-Chestplate.png" alt="Amethyst Chestplate" width="440" height="220">
+<img src="https://i.ibb.co/nrK4rny/Amethyst-Leggings.png" alt="Amethyst Leggings" width="440" height="220">
+<img src="https://i.ibb.co/bXx6Tgw/Amethyst-Boots.png" alt="Amethyst Boots" width="440" height="220">
 
 
 

@@ -27,24 +27,24 @@
 <img src="https://i.ibb.co/yPLGddN/Copper-Dagger.png" alt="Copper Dagger" width="220" height="110">
 
 ## Tin
-<img src="https://i.ibb.co/5cXYNVg/Tin-Sword-Recipe.png" alt="Tin Sword" width="220" height="130">
-<img src="https://i.ibb.co/sQy1ww6/Tin-Battleaxe-Recipe.png" alt="Tin Battleaxe" width="220" height="130">
-<img src="https://i.ibb.co/gZFYhNn/Tin-Mace-Recipe.png" alt="Tin Mace" width="220" height="130">
-<img src="https://i.ibb.co/hHb61Nx/Tin-Dagger-Recipe.png" alt="Tin Dagger" width="220" height="130">
+<img src="https://i.ibb.co/5cXYNVg/Tin-Sword-Recipe.png" alt="Tin Sword" width="220" height="120">
+<img src="https://i.ibb.co/sQy1ww6/Tin-Battleaxe-Recipe.png" alt="Tin Battleaxe" width="220" height="120">
+<img src="https://i.ibb.co/gZFYhNn/Tin-Mace-Recipe.png" alt="Tin Mace" width="220" height="120">
+<img src="https://i.ibb.co/hHb61Nx/Tin-Dagger-Recipe.png" alt="Tin Dagger" width="220" height="120">
 
 ## Bronze
-<img src="https://i.ibb.co/CJRv3ZM/Bronze-Sword.png" alt="Bronze Sword" width="220" height="120">
-<img src="https://i.ibb.co/X5w9GVS/Bronze-Battle-Axe.png" alt="Bronze Battleaxe" width="220" height="120">
-<img src="https://i.ibb.co/2tXnpsd/Bronze-Mace.png" alt="Bronze Mace" width="220" height="120">
-<img src="https://i.ibb.co/mR4q46B/Bronze-Dagger.png" alt="Bronze Dagger" width="220" height="120">
+<img src="https://i.ibb.co/CJRv3ZM/Bronze-Sword.png" alt="Bronze Sword" width="220" height="110">
+<img src="https://i.ibb.co/X5w9GVS/Bronze-Battle-Axe.png" alt="Bronze Battleaxe" width="220" height="110">
+<img src="https://i.ibb.co/2tXnpsd/Bronze-Mace.png" alt="Bronze Mace" width="220" height="110">
+<img src="https://i.ibb.co/mR4q46B/Bronze-Dagger.png" alt="Bronze Dagger" width="220" height="110">
 
 ## Silver
 - Silver weapons have Smite 2 applied automatically
 ***
-<img src="https://i.ibb.co/YRV770p/Silver-Sword-Recipe.png" alt="Silver Sword" width="220" height="120">
-<img src="https://i.ibb.co/rH726yC/Silver-Battle-Axe-Recipe.png" alt="Silver Battleaxe" width="220" height="120">
-<img src="https://i.ibb.co/Df9CG8P/Silver-Mace-Recipe.png" alt="Silver Mace" width="220" height="120">
-<img src="https://i.ibb.co/85jXrPR/Silver-Dagger-Recipe.png" alt="Silver Dagger" width="220" height="120">
+<img src="https://i.ibb.co/YRV770p/Silver-Sword-Recipe.png" alt="Silver Sword" width="220" height="110">
+<img src="https://i.ibb.co/rH726yC/Silver-Battle-Axe-Recipe.png" alt="Silver Battleaxe" width="220" height="110">
+<img src="https://i.ibb.co/Df9CG8P/Silver-Mace-Recipe.png" alt="Silver Mace" width="220" height="110">
+<img src="https://i.ibb.co/85jXrPR/Silver-Dagger-Recipe.png" alt="Silver Dagger" width="220" height="110">
 
 ## Iron
 <img src="https://i.ibb.co/gdnNMLL/Iron-Battle-Axe.png" alt="Iron Battleaxe" width="285" height="150">

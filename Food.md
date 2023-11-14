@@ -15,3 +15,11 @@
 - Gives a medium regeneration effect and a haste 2 effect
 <img src="https://i.ibb.co/7pT57kh/Cobalt-Apple.png" alt="Cobalt Apple" width="440" height="220">
 
+## Velvet
+<img src="https://i.ibb.co/58Y3hZd/Velvet-Recipe.png" alt="Velvet" width="440" height="220">
+
+## Carrot Cake
+<img src="https://i.ibb.co/0ZR6KKD/Carrot-Cake-Recipe.png" alt="Carrot Cake" width="440" height="220">
+
+## Chocolate
+<img src="https://i.ibb.co/yXy2sXY/Chocolate-Recipe.png" alt="Chocolate" width="440" height="220">

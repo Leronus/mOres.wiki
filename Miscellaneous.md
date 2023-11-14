@@ -16,7 +16,7 @@
 <img src="https://i.ibb.co/RStT4zX/Silver-Ingot-Smelting-Recipe-1.png" alt="Raw Silver and Nether Silver Ore to Silver Ingot" width="170" height="220">
 
 ## Metal Wire (1.19+) / Chain (1.16 & 1.18)
-- Can be used to craft chainmail [armor](https://github.com/Leronus/mOres/wiki/Armor)
+- Can be used to craft chainmail [armor](https://github.com/Leronus/mOres/wiki/Armor) using Iron Ingots
 <img src="https://i.ibb.co/pdkwJJx/Chain-Recipe.png" alt="Chain Recipe" width="440" height="220">
 
 # 1.16.5

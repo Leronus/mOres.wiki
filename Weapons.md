@@ -87,10 +87,10 @@
 <img src="https://i.ibb.co/4RwjcfJ/Obsidian-Dagger.png" alt="Obsidian Dagger" width="536" height="113">
 
 ## Emerald
-<img src="https://i.ibb.co/1vvKJw2/Emerald-Sword-Recipe.png" alt="Emerald Sword" width="220" height="130">
-<img src="https://i.ibb.co/BTpD2fT/Emerald-Battleaxe.png" alt="Emerald Battleaxe" width="220" height="130">
-<img src="https://i.ibb.co/f05qV2V/Emerald-Mace-Recipe.png" alt="Emerald Mace" width="220" height="130">
-<img src="https://i.ibb.co/M5Sj3dR/Emerald-Dagger-Recipe.png" alt="Emerald Dagger" width="220" height="130">
+<img src="https://i.ibb.co/xgbCsX3/Emerald-Sword-Recipe.png" alt="Emerald Sword" width="220" height="120">
+<img src="https://i.ibb.co/vDsjMLm/Emerald-Battle-Axe-Recipe.png" alt="Emerald Battleaxe" width="220" height="120">
+<img src="https://i.ibb.co/BfbYhQb/Emerald-Mace-Recipe.png" alt="Emerald Mace" width="220" height="120">
+<img src="https://i.ibb.co/j53pkdS/Emerald-Dagger-Recipe.png" alt="Emerald Dagger" width="220" height="120">
 
 ## Topaz
 <img src="https://i.ibb.co/Cvcd5yf/Topaz-Sword-Recipe.png" alt="Topaz Sword" width="220" height="120">

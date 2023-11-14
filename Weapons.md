@@ -69,10 +69,10 @@
 <img src="https://i.ibb.co/gj17CYg/Cobalt-Dagger.png" alt="Cobalt Dagger" width="220" height="110">
 
 ## Carbon Steel
-<img src="https://i.ibb.co/dGbqwKM/Carbon-Steel-Sword-Recipe.png" alt="Carbon Steel Sword" width="220" height="120">
-<img src="https://i.ibb.co/wNtfcx2/Carbon-Steel-Battleaxe-Recipe.png" alt="Carbon Steel Battleaxe" width="220" height="120">
-<img src="https://i.ibb.co/BtbZshw/Carbon-Steel-Mace-Recipe.png" alt="Carbon Steel Mace" width="220" height="120">
-<img src="https://i.ibb.co/qCyvX2h/Carbon-Steel-Dagger-Recipe.png" alt="Carbon Steel Dagger" width="220" height="120">
+<img src="https://i.ibb.co/dGbqwKM/Carbon-Steel-Sword-Recipe.png" alt="Carbon Steel Sword" width="220" height="110">
+<img src="https://i.ibb.co/wNtfcx2/Carbon-Steel-Battleaxe-Recipe.png" alt="Carbon Steel Battleaxe" width="220" height="110">
+<img src="https://i.ibb.co/BtbZshw/Carbon-Steel-Mace-Recipe.png" alt="Carbon Steel Mace" width="220" height="110">
+<img src="https://i.ibb.co/qCyvX2h/Carbon-Steel-Dagger-Recipe.png" alt="Carbon Steel Dagger" width="220" height="110">
 
 ## Amethyst
 <img src="https://i.ibb.co/ygfGWp0/Amethyst-Sword.png" alt="Amethyst Sword" width="220" height="110">
@@ -87,62 +87,62 @@
 <img src="https://i.ibb.co/4RwjcfJ/Obsidian-Dagger.png" alt="Obsidian Dagger" width="536" height="113">
 
 ## Emerald
-<img src="https://i.ibb.co/xgbCsX3/Emerald-Sword-Recipe.png" alt="Emerald Sword" width="220" height="120">
-<img src="https://i.ibb.co/vDsjMLm/Emerald-Battle-Axe-Recipe.png" alt="Emerald Battleaxe" width="220" height="120">
-<img src="https://i.ibb.co/BfbYhQb/Emerald-Mace-Recipe.png" alt="Emerald Mace" width="220" height="120">
-<img src="https://i.ibb.co/j53pkdS/Emerald-Dagger-Recipe.png" alt="Emerald Dagger" width="220" height="120">
+<img src="https://i.ibb.co/xgbCsX3/Emerald-Sword-Recipe.png" alt="Emerald Sword" width="220" height="110">
+<img src="https://i.ibb.co/vDsjMLm/Emerald-Battle-Axe-Recipe.png" alt="Emerald Battleaxe" width="220" height="110">
+<img src="https://i.ibb.co/BfbYhQb/Emerald-Mace-Recipe.png" alt="Emerald Mace" width="220" height="110">
+<img src="https://i.ibb.co/j53pkdS/Emerald-Dagger-Recipe.png" alt="Emerald Dagger" width="220" height="110">
 
 ## Topaz
-<img src="https://i.ibb.co/Cvcd5yf/Topaz-Sword-Recipe.png" alt="Topaz Sword" width="220" height="120">
-<img src="https://i.ibb.co/55Z7cxS/Topaz-Battle-Axe.png" alt="Topaz Battleaxe" width="220" height="120">
-<img src="https://i.ibb.co/y0ZkqP5/Topaz-Mace.png" alt="Topaz Mace" width="220" height="120">
-<img src="https://i.ibb.co/hRWmnvP/Topaz-Dagger.png" alt="Topaz Dagger" width="220" height="120">
+<img src="https://i.ibb.co/sR3qfQH/Topaz-Sword-Recipe.png" alt="Topaz Sword" width="220" height="110">
+<img src="https://i.ibb.co/JCBSK2B/Topaz-Battle-Axe-Recipe.png" alt="Topaz Battleaxe" width="220" height="110">
+<img src="https://i.ibb.co/X3rbGjF/Topaz-Mace-Recipe.png" alt="Topaz Mace" width="220" height="110">
+<img src="https://i.ibb.co/WfkwvmC/Topaz-Dagger-Recipe.png" alt="Topaz Dagger" width="220" height="110">
 
 ## Tourmaline
-<img src="https://i.ibb.co/bz1dFLQ/Tourmaline-Sword.png" alt="Tourmaline Sword" width="220" height="120">
-<img src="https://i.ibb.co/PMdNpqN/Tourmaline-Battle-Axe.png" alt="Tourmaline Battleaxe" width="220" height="120">
-<img src="https://i.ibb.co/9yMZCvV/Tourmaline-Mace.png" alt="Tourmaline Mace" width="220" height="120">
-<img src="https://i.ibb.co/rtSjzL2/Tourmaline-Dagger.png" alt="Tourmaline Dagger" width="220" height="120">
+<img src="https://i.ibb.co/q785S8T/Tourmaline-Sword-Recipe.png" alt="Tourmaline Sword" width="220" height="110">
+<img src="https://i.ibb.co/5WHVLj3/Tourmaline-Battle-Axe-Recipe.png" alt="Tourmaline Battleaxe" width="220" height="110">
+<img src="https://i.ibb.co/s5wMXXG/Tourmaline-Mace-Recipe.png" alt="Tourmaline Mace" width="220" height="110">
+<img src="https://i.ibb.co/rd3BdrW/Tourmaline-Dagger-Recipe.png" alt="Tourmaline Dagger" width="220" height="110">
 
 ## Tanzanite
-<img src="https://i.ibb.co/v18ngXh/Tanzanite-Sword.png" alt="Tanzanite Sword" width="220" height="120">
-<img src="https://i.ibb.co/BqHvthF/Tanzanite-Battle-Axe.png" alt="Tanzanite Battleaxe" width="220" height="120">
-<img src="https://i.ibb.co/W51TS4X/Tanzanite-Mace.png" alt="Tanzanite Mace" width="220" height="120">
-<img src="https://i.ibb.co/6F2fn5v/Tanzanite-Dagger.png" alt="Tanzanite Dagger" width="220" height="120">
+<img src="https://i.ibb.co/5BwYkYS/Tanzanite-Sword-Recipe.png" alt="Tanzanite Sword" width="220" height="110">
+<img src="https://i.ibb.co/fQvFjn3/Tanzanite-Battle-Axe-Recipe.png" alt="Tanzanite Battleaxe" width="220" height="110">
+<img src="https://i.ibb.co/CKLh0MJ/Tanzanite-Mace-Recipe.png" alt="Tanzanite Mace" width="220" height="110">
+<img src="https://i.ibb.co/yBL2Xq5/Tanzanite-Dagger-Recipe.png" alt="Tanzanite Dagger" width="220" height="110">
 
 ## Ruby
-<img src="https://i.ibb.co/4N26379/Ruby-Sword-Recipe.png" alt="Ruby Sword" width="220" height="130">
-<img src="https://i.ibb.co/nBv4Wrm/Ruby-Battleaxe-Recipe.png" alt="Ruby Battleaxe" width="220" height="130">
-<img src="https://i.ibb.co/1mrdYS9/Ruby-Mace-Recipe.png" alt="Ruby Mace" width="220" height="130">
-<img src="https://i.ibb.co/fQBKNP5/Ruby-Dagger-Recipe.png" alt="Ruby Dagger" width="220" height="130">
+<img src="https://i.ibb.co/dBfqZhW/Ruby-Sword-Recipe.png" alt="Ruby Sword" width="220" height="110">
+<img src="https://i.ibb.co/87q8Pz4/Ruby-Battle-Axe-Recipe.png" alt="Ruby Battleaxe" width="220" height="110">
+<img src="https://i.ibb.co/PFzN89F/Ruby-Mace-Recipe.png" alt="Ruby Mace" width="220" height="110">
+<img src="https://i.ibb.co/RDBWMBq/Ruby-Dagger-Recipe.png" alt="Ruby Dagger" width="220" height="110">
 
 ## Sapphire
-<img src="https://i.ibb.co/XCNWLzr/Sapphire-Sword-Recipe.png" alt="Sapphire Sword" width="220" height="130">
-<img src="https://i.ibb.co/jzRy0fg/Sapphire-Battleaxe-Recipe.png" alt="Sapphire Battleaxe" width="220" height="130">
-<img src="https://i.ibb.co/tK9kC5v/Sapphire-Mace-Recipe.png" alt="Sapphire Mace" width="220" height="130">
-<img src="https://i.ibb.co/ZGf7S3z/Sapphire-Dagger-Recipe.png" alt="Sapphire Dagger" width="220" height="130">
+<img src="https://i.ibb.co/K7Cf84S/Sapphire-Sword-Recipe.png" alt="Sapphire Sword" width="220" height="110">
+<img src="https://i.ibb.co/SwPmG9t/Sapphire-Battle-Axe-Recipe.png" alt="Sapphire Battleaxe" width="220" height="110">
+<img src="https://i.ibb.co/YbXQzdN/Sapphire-Mace-Recipe.png" alt="Sapphire Mace" width="220" height="110">
+<img src="https://i.ibb.co/MsDqPvs/Sapphire-Dagger-Recipe.png" alt="Sapphire Dagger" width="220" height="110">
 
 ## Diamond
-<img src="https://i.ibb.co/PhB51qm/Diamond-Battleaxe-Recipe.png" alt="Diamond Battleaxe" width="275" height="150">
-<img src="https://i.ibb.co/BrN5nCx/Diamond-Mace-Recipe.png" alt="Diamond Mace" width="275" height="150">
-<img src="https://i.ibb.co/3S553m6/Diamond-Dagger-Recipe.png" alt="Diamond Dagger" width="275" height="150">
+<img src="https://i.ibb.co/PhB51qm/Diamond-Battleaxe-Recipe.png" alt="Diamond Battleaxe" width="270" height="140">
+<img src="https://i.ibb.co/BrN5nCx/Diamond-Mace-Recipe.png" alt="Diamond Mace" width="270" height="140">
+<img src="https://i.ibb.co/3S553m6/Diamond-Dagger-Recipe.png" alt="Diamond Dagger" width="270" height="140">
 
 ## Moissanite
-<img src="https://i.ibb.co/cvmMFHd/Moissanite-Sword.png" alt="Moissanite Sword" width="220" height="120">
-<img src="https://i.ibb.co/Z2TbQq5/Moissanite-Battle-Axe.png" alt="Moissanite Battleaxe" width="220" height="120">
-<img src="https://i.ibb.co/8sr7Ggg/Moissanite-Mace.png" alt="Moissanite Mace" width="220" height="120">
-<img src="https://i.ibb.co/VSpmxkW/Moissanite-Dagger.png" alt="Moissanite Dagger" width="220" height="120">
+<img src="https://i.ibb.co/qJtfK04/Moissanite-Sword-Recipe.png" alt="Moissanite Sword" width="220" height="110">
+<img src="https://i.ibb.co/N1dQ0N7/Moissanite-Battle-Axe-Recipe.png" alt="Moissanite Battleaxe" width="220" height="110">
+<img src="https://i.ibb.co/G5znymH/Moissanite-Mace-Recipe.png" alt="Moissanite Mace" width="220" height="110">
+<img src="https://i.ibb.co/HPb8g98/Moissanite-Dagger-Recipe.png" alt="Moissanite Dagger" width="220" height="110">
 
 ## Netherite
-<img src="https://i.ibb.co/cTLFmJW/Netherite-Battleaxe-Recipe.png" alt="Netherite Battleaxe" width="275" height="150">
-<img src="https://i.ibb.co/0j5VGmJ/Netherite-Mace-Recipe.png" alt="Netherite Mace" width="275" height="150">
-<img src="https://i.ibb.co/VYBbcs3/Netherite-Dagger-Recipe.png" alt="Netherite Dagger" width="275" height="150">
+<img src="https://i.ibb.co/cTLFmJW/Netherite-Battleaxe-Recipe.png" alt="Netherite Battleaxe" width="270" height="140">
+<img src="https://i.ibb.co/0j5VGmJ/Netherite-Mace-Recipe.png" alt="Netherite Mace" width="270" height="140">
+<img src="https://i.ibb.co/VYBbcs3/Netherite-Dagger-Recipe.png" alt="Netherite Dagger" width="270" height="140">
 
 ## Onyx (1.19) / Carbonado (1.16)
-<img src="https://i.ibb.co/28hYJtY/Onyx-Sword-Recipe.png" alt="Carbonado Sword" width="220" height="130">
-<img src="https://i.ibb.co/xXqPkSY/Onyx-Battleaxe-Recipe.png" alt="Carbonado Battleaxe" width="220" height="130">
-<img src="https://i.ibb.co/CVvmJqd/Onyx-Mace-Recipe.png" alt="Carbonado Mace" width="220" height="130">
-<img src="https://i.ibb.co/GRSdV0X/Onyx-Dagger-Recipe.png" alt="Carbonado Dagger" width="220" height="130">
+<img src="https://i.ibb.co/28hYJtY/Onyx-Sword-Recipe.png" alt="Carbonado Sword" width="220" height="120">
+<img src="https://i.ibb.co/xXqPkSY/Onyx-Battleaxe-Recipe.png" alt="Carbonado Battleaxe" width="220" height="120">
+<img src="https://i.ibb.co/CVvmJqd/Onyx-Mace-Recipe.png" alt="Carbonado Mace" width="220" height="120">
+<img src="https://i.ibb.co/GRSdV0X/Onyx-Dagger-Recipe.png" alt="Carbonado Dagger" width="220" height="120">
 
 ## Turquoise
 <img src="https://i.ibb.co/4fHpTVg/Turqoise-Sword-Recipe.png" alt="Turquoise Sword" width="220" height="110">

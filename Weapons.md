@@ -11,14 +11,14 @@
 - Slightly lower attack damage in comparison to sword
 
 ## Wood
-<img src="https://i.ibb.co/d4K0kTb/Wooden-Battleaxe-Recipe.png" alt="Wooden Battleaxe" width="275" height="150">
-<img src="https://i.ibb.co/VSHxKtV/Wooden-Mace-Recipe.png" alt="Wooden Mace" width="275" height="150">
-<img src="https://i.ibb.co/QntgSpP/Wooden-Dagger-Recipe.png" alt="Wooden Dagger" width="275" height="150">
+<img src="https://i.ibb.co/d4K0kTb/Wooden-Battleaxe-Recipe.png" alt="Wooden Battleaxe" width="270" height="140">
+<img src="https://i.ibb.co/VSHxKtV/Wooden-Mace-Recipe.png" alt="Wooden Mace" width="270" height="140">
+<img src="https://i.ibb.co/QntgSpP/Wooden-Dagger-Recipe.png" alt="Wooden Dagger" width="270" height="140">
 
 ## Stone
-<img src="https://i.ibb.co/wwZbL1N/Stone-Battleaxe-Recipe.png" alt="Stone Battleaxe" width="275" height="150">
-<img src="https://i.ibb.co/3TghxpM/Stone-Mace-Recipe.png" alt="Stone Mace" width="275" height="150">
-<img src="https://i.ibb.co/mRzm5hF/Stone-Dagger-Recipe.png" alt="Stone Dagger" width="275" height="150">
+<img src="https://i.ibb.co/wwZbL1N/Stone-Battleaxe-Recipe.png" alt="Stone Battleaxe" width="270" height="140">
+<img src="https://i.ibb.co/3TghxpM/Stone-Mace-Recipe.png" alt="Stone Mace" width="270" height="140">
+<img src="https://i.ibb.co/mRzm5hF/Stone-Dagger-Recipe.png" alt="Stone Dagger" width="270" height="140">
 
 ## Copper
 <img src="https://i.ibb.co/cDRFqkC/Copper-Sword.png" alt="Copper Sword" width="220" height="110">
@@ -47,38 +47,38 @@
 <img src="https://i.ibb.co/85jXrPR/Silver-Dagger-Recipe.png" alt="Silver Dagger" width="220" height="110">
 
 ## Iron
-<img src="https://i.ibb.co/gdnNMLL/Iron-Battle-Axe.png" alt="Iron Battleaxe" width="285" height="150">
-<img src="https://i.ibb.co/3kbZt31/Iron-Mace.png" alt="Iron Mace" width="285" height="150">
-<img src="https://i.ibb.co/1TP0L7R/Iron-Dagger.png" alt="Iron Dagger" width="285" height="150">
+<img src="https://i.ibb.co/gdnNMLL/Iron-Battle-Axe.png" alt="Iron Battleaxe" width="270" height="140">
+<img src="https://i.ibb.co/3kbZt31/Iron-Mace.png" alt="Iron Mace" width="270" height="140">
+<img src="https://i.ibb.co/1TP0L7R/Iron-Dagger.png" alt="Iron Dagger" width="270" height="140">
 
 ## Sterling Silver
-<img src="https://i.ibb.co/cQX8NT2/Sterling-Silver-Sword-Recipe.png" alt="Sterling Silver Sword" width="220" height="130">
-<img src="https://i.ibb.co/sKbJP1f/Sterling-Silver-Battleaxe-Recipe.png" alt="Sterling Silver Battleaxe" width="220" height="130">
-<img src="https://i.ibb.co/9p4BrkC/Sterling-Silver-Mace-Recipe.png" alt="Sterling Silver Mace" width="220" height="130">
-<img src="https://i.ibb.co/M5m0t22/Sterling-Silver-Dagger-Recipe.png" alt="Sterling Silver Dagger" width="220" height="130">
+<img src="https://i.ibb.co/cQX8NT2/Sterling-Silver-Sword-Recipe.png" alt="Sterling Silver Sword" width="220" height="120">
+<img src="https://i.ibb.co/sKbJP1f/Sterling-Silver-Battleaxe-Recipe.png" alt="Sterling Silver Battleaxe" width="220" height="120">
+<img src="https://i.ibb.co/9p4BrkC/Sterling-Silver-Mace-Recipe.png" alt="Sterling Silver Mace" width="220" height="120">
+<img src="https://i.ibb.co/M5m0t22/Sterling-Silver-Dagger-Recipe.png" alt="Sterling Silver Dagger" width="220" height="120">
 
 ## Gold
-<img src="https://i.ibb.co/7WLWVhp/Golden-Battleaxe-Recipe.png" alt="Golden Battleaxe" width="275" height="150">
-<img src="https://i.ibb.co/3MDdXK8/Golden-Mace-Recipe.png" alt="Golden Battleaxe" width="275" height="150">
-<img src="https://i.ibb.co/h7CPQXc/Golden-Dagger-Recipe.png" alt="Golden Dagger" width="275" height="150">
+<img src="https://i.ibb.co/7WLWVhp/Golden-Battleaxe-Recipe.png" alt="Golden Battleaxe" width="270" height="140">
+<img src="https://i.ibb.co/3MDdXK8/Golden-Mace-Recipe.png" alt="Golden Battleaxe" width="270" height="140">
+<img src="https://i.ibb.co/h7CPQXc/Golden-Dagger-Recipe.png" alt="Golden Dagger" width="270" height="140">
 
 ## Cobalt
-<img src="https://i.ibb.co/DW22BHS/Cobalt-Sword.png" alt="Cobalt Sword" width="220" height="120">
-<img src="https://i.ibb.co/dKSWMjK/Cobalt-Battle-Axe.png" alt="Cobalt Battleaxe" width="220" height="120">
-<img src="https://i.ibb.co/9n5Pjwx/Cobalt-Mace.png" alt="Cobalt Mace" width="220" height="120">
-<img src="https://i.ibb.co/gj17CYg/Cobalt-Dagger.png" alt="Cobalt Dagger" width="220" height="120">
+<img src="https://i.ibb.co/DW22BHS/Cobalt-Sword.png" alt="Cobalt Sword" width="220" height="110">
+<img src="https://i.ibb.co/dKSWMjK/Cobalt-Battle-Axe.png" alt="Cobalt Battleaxe" width="220" height="110">
+<img src="https://i.ibb.co/9n5Pjwx/Cobalt-Mace.png" alt="Cobalt Mace" width="220" height="110">
+<img src="https://i.ibb.co/gj17CYg/Cobalt-Dagger.png" alt="Cobalt Dagger" width="220" height="110">
 
 ## Carbon Steel
-<img src="https://i.ibb.co/dGbqwKM/Carbon-Steel-Sword-Recipe.png" alt="Carbon Steel Sword" width="220" height="130">
-<img src="https://i.ibb.co/wNtfcx2/Carbon-Steel-Battleaxe-Recipe.png" alt="Carbon Steel Battleaxe" width="220" height="130">
-<img src="https://i.ibb.co/BtbZshw/Carbon-Steel-Mace-Recipe.png" alt="Carbon Steel Mace" width="220" height="130">
-<img src="https://i.ibb.co/qCyvX2h/Carbon-Steel-Dagger-Recipe.png" alt="Carbon Steel Dagger" width="220" height="130">
+<img src="https://i.ibb.co/dGbqwKM/Carbon-Steel-Sword-Recipe.png" alt="Carbon Steel Sword" width="220" height="120">
+<img src="https://i.ibb.co/wNtfcx2/Carbon-Steel-Battleaxe-Recipe.png" alt="Carbon Steel Battleaxe" width="220" height="120">
+<img src="https://i.ibb.co/BtbZshw/Carbon-Steel-Mace-Recipe.png" alt="Carbon Steel Mace" width="220" height="120">
+<img src="https://i.ibb.co/qCyvX2h/Carbon-Steel-Dagger-Recipe.png" alt="Carbon Steel Dagger" width="220" height="120">
 
 ## Amethyst
-<img src="https://i.ibb.co/ygfGWp0/Amethyst-Sword.png" alt="Amethyst Sword" width="220" height="120">
-<img src="https://i.ibb.co/yyDpLfk/Amethyst-Battle-Axe.png" alt="Amethyst Battleaxe" width="220" height="120">
-<img src="https://i.ibb.co/n3DF0Xr/Amethyst-Mace.png" alt="Amethyst Mace" width="220" height="120">
-<img src="https://i.ibb.co/wrHwhkQ/Amethyst-Dagger.png" alt="Amethyst Dagger" width="220" height="120">
+<img src="https://i.ibb.co/ygfGWp0/Amethyst-Sword.png" alt="Amethyst Sword" width="220" height="110">
+<img src="https://i.ibb.co/yyDpLfk/Amethyst-Battle-Axe.png" alt="Amethyst Battleaxe" width="220" height="110">
+<img src="https://i.ibb.co/n3DF0Xr/Amethyst-Mace.png" alt="Amethyst Mace" width="220" height="110">
+<img src="https://i.ibb.co/wrHwhkQ/Amethyst-Dagger.png" alt="Amethyst Dagger" width="220" height="110">
 
 ## Obsidian
 <img src="https://i.ibb.co/MSWGKdJ/Obsidian-Sword.png" alt="Obsidian Sword" width="536" height="113">

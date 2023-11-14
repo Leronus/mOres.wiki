@@ -21,10 +21,10 @@
 <img src="https://i.ibb.co/mRzm5hF/Stone-Dagger-Recipe.png" alt="Stone Dagger" width="275" height="150">
 
 ## Copper
-<img src="https://i.ibb.co/cDRFqkC/Copper-Sword.png" alt="Copper Sword" width="220" height="120">
-<img src="https://i.ibb.co/34VgrD1/Copper-Battle-Axe.png" alt="Copper Battleaxe" width="220" height="120">
-<img src="https://i.ibb.co/L1WJBwH/Copper-Mace.png" alt="Copper Mace" width="220" height="120">
-<img src="https://i.ibb.co/yPLGddN/Copper-Dagger.png" alt="Copper Dagger" width="220" height="120">
+<img src="https://i.ibb.co/cDRFqkC/Copper-Sword.png" alt="Copper Sword" width="220" height="110">
+<img src="https://i.ibb.co/34VgrD1/Copper-Battle-Axe.png" alt="Copper Battleaxe" width="220" height="110">
+<img src="https://i.ibb.co/L1WJBwH/Copper-Mace.png" alt="Copper Mace" width="220" height="110">
+<img src="https://i.ibb.co/yPLGddN/Copper-Dagger.png" alt="Copper Dagger" width="220" height="110">
 
 ## Tin
 <img src="https://i.ibb.co/5cXYNVg/Tin-Sword-Recipe.png" alt="Tin Sword" width="220" height="130">

@@ -41,10 +41,10 @@
 ## Silver
 - Silver weapons have Smite 2 applied automatically
 ***
-<img src="https://i.ibb.co/c1W5fXs/Silver-Sword.png" alt="Silver Sword" width="220" height="120">
-<img src="https://i.ibb.co/JmZNrB5/Silver-Battle-Axe.png" alt="Silver Battleaxe" width="220" height="120">
-<img src="https://i.ibb.co/FWMCczk/Silver-Mace.png" alt="Silver Mace" width="220" height="120">
-<img src="https://i.ibb.co/6y8bWh4/Silver-Dagger.png" alt="Silver Dagger" width="220" height="120">
+<img src="https://i.ibb.co/YRV770p/Silver-Sword-Recipe.png" alt="Silver Sword" width="220" height="120">
+<img src="https://i.ibb.co/rH726yC/Silver-Battle-Axe-Recipe.png" alt="Silver Battleaxe" width="220" height="120">
+<img src="https://i.ibb.co/Df9CG8P/Silver-Mace-Recipe.png" alt="Silver Mace" width="220" height="120">
+<img src="https://i.ibb.co/85jXrPR/Silver-Dagger-Recipe.png" alt="Silver Dagger" width="220" height="120">
 
 ## Iron
 <img src="https://i.ibb.co/gdnNMLL/Iron-Battle-Axe.png" alt="Iron Battleaxe" width="285" height="150">

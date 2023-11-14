@@ -145,13 +145,13 @@
 <img src="https://i.ibb.co/GRSdV0X/Onyx-Dagger-Recipe.png" alt="Carbonado Dagger" width="220" height="130">
 
 ## Turquoise
-<img src="https://i.ibb.co/m4yq8Xc/Turquoise-Sword-Recipe.png" alt="Turquoise Sword" width="220" height="130">
-<img src="https://i.ibb.co/KNgMG5G/Turquoise-Battle-Axe.png" alt="Turquoise Battleaxe" width="220" height="120">
-<img src="https://i.ibb.co/4sDbtMZ/Turquoise-Mace.png" alt="Turquoise Mace" width="220" height="120">
-<img src="https://i.ibb.co/zHJYY3T/Turquoise-Dagger-Recipe.png" alt="Turquoise Dagger" width="220" height="130">
+<img src="https://i.ibb.co/4fHpTVg/Turqoise-Sword-Recipe.png" alt="Turquoise Sword" width="220" height="110">
+<img src="https://i.ibb.co/WWM64Pf/Turqoise-Battle-Axe-Recipe.png" alt="Turquoise Battleaxe" width="220" height="110">
+<img src="https://i.ibb.co/1JwYXLD/Turqoise-Mace-Recipe.png" alt="Turquoise Mace" width="220" height="110">
+<img src="https://i.ibb.co/5TKh5CP/Turqoise-Dagger-Recipe.png" alt="Turquoise Dagger" width="220" height="110">
 
 ## Graphene
-<img src="https://i.ibb.co/k33W4pS/Graphene-Sword-Recipe.png" alt="Graphene Sword" width="220" height="130">
-<img src="https://i.ibb.co/6BdN8NB/Graphene-Battleaxe-Recipe.png" alt="Graphene Battleaxe" width="220" height="130">
-<img src="https://i.ibb.co/wMdgMmB/Graphene-Mace-Recipe.png" alt="Graphene Mace" width="220" height="130">
-<img src="https://i.ibb.co/qJkJhBS/Graphene-Dagger-Recipe.png" alt="Graphene Dagger" width="220" height="130">
+<img src="https://i.ibb.co/k33W4pS/Graphene-Sword-Recipe.png" alt="Graphene Sword" width="220" height="120">
+<img src="https://i.ibb.co/6BdN8NB/Graphene-Battleaxe-Recipe.png" alt="Graphene Battleaxe" width="220" height="120">
+<img src="https://i.ibb.co/wMdgMmB/Graphene-Mace-Recipe.png" alt="Graphene Mace" width="220" height="120">
+<img src="https://i.ibb.co/qJkJhBS/Graphene-Dagger-Recipe.png" alt="Graphene Dagger" width="220" height="120">

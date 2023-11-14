@@ -16,22 +16,22 @@
 ![Bronze Ingot](https://i.ibb.co/0X1TQhs/Bronze-Ingot-Alloy-Recipe.png)
 
 ## Sterling Silver Alloying
-- A Sterling Silver Ingot is obtained by alloying a Silver Ingot and a Copper Ingot ![Copper Ingot](https://i.ibb.co/8mfHmwy/copper-ingot.png) in a Alloy Furnace ![Alloy Furnace](https://i.ibb.co/1v1NksR/alloy-furnace-front.png)
+- A Sterling Silver Ingot is obtained by alloying a Silver Ingot ![Silver Ingot](https://i.ibb.co/SrYskS4/silver-ingot.png) and a Copper Ingot ![Copper Ingot](https://i.ibb.co/8mfHmwy/copper-ingot.png) in a Alloy Furnace ![Alloy Furnace](https://i.ibb.co/1v1NksR/alloy-furnace-front.png)
 ***
 ![Sterling Silver Ingot](https://i.ibb.co/VxQhkVg/Sterling-Silver-Ingot-Alloy-Recipe.png)
 
 ## Carbon Steel Alloying
-- A Carbon Steel Ingot is obtained by alloying an Iron Ingot and Coal in a Alloy Furnace ![Alloy Furnace](https://i.ibb.co/1v1NksR/alloy-furnace-front.png)
+- A Carbon Steel Ingot is obtained by alloying an Iron Ingot ![Iron Ingot](https://i.ibb.co/yQKG4tv/iron-ingot.png) and Coal ![Coal](https://i.ibb.co/HPn9QJM/coal.png) in a Alloy Furnace ![Alloy Furnace](https://i.ibb.co/1v1NksR/alloy-furnace-front.png)
 ***
 ![Carbon Steel Ingot](https://i.ibb.co/dWhdhnR/Carbon-Steel-Ingot-Alloy-Recipe.png)
 
 ## Graphene Alloying
-- A Graphene Gem is obtained by alloying a Turquoise Gem and a Onyx Gem in a Alloy Furnace ![Alloy Furnace](https://i.ibb.co/1v1NksR/alloy-furnace-front.png)
+- A Graphene Gem is obtained by alloying a Turquoise Gem ![Turquoise Gem](https://i.ibb.co/vBH3g70/turquoise-gem.png) and a Onyx Gem ![Onyx Gem](https://i.ibb.co/vqNJfwQ/onyx-gem.png) in a Alloy Furnace ![Alloy Furnace](https://i.ibb.co/1v1NksR/alloy-furnace-front.png)
 ***
 ![Graphene Gem](https://i.ibb.co/bH9GqN2/Graphene-Alloy-Recipe.png)
 
 ## Obsidian Smithing
-- Obsidian Ingot is obtained by blasting Obsidian in a Blast Furnace
+- Obsidian Ingot ![Obsidian Ingot](https://i.ibb.co/R29D2Gq/obsidian-ingot.png) is obtained by blasting Obsidian ![Obsidian](https://i.ibb.co/6XxqGdY/obsidian.png) in a Blast Furnace ![Blast Furnace](https://i.ibb.co/7CX8M01/blast-furnace-front.png)
 ***
 - Image is to be replaced (W.I.P.)
 ![Obsidian Ingot](https://i.ibb.co/bH9GqN2/Graphene-Alloy-Recipe.png)

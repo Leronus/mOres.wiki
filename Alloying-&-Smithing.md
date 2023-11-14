@@ -1,7 +1,7 @@
 ## Catalysts
 - Redstone
 - Bone Meal
-- Amethyst Gem
+- Amethyst Shard ![Amethyst Shard](https://i.ibb.co/26RNGTg/amethyst-gem.png)
 - Gunpowder
 
 ## Alloy Furnace Crafting

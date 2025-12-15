@@ -138,11 +138,11 @@
 <img src="https://i.ibb.co/0j5VGmJ/Netherite-Mace-Recipe.png" alt="Netherite Mace" width="270" height="140">
 <img src="https://i.ibb.co/VYBbcs3/Netherite-Dagger-Recipe.png" alt="Netherite Dagger" width="270" height="140">
 
-## Onyx (1.19) / Carbonado (1.16)
-<img src="https://i.ibb.co/28hYJtY/Onyx-Sword-Recipe.png" alt="Carbonado Sword" width="220" height="120">
-<img src="https://i.ibb.co/xXqPkSY/Onyx-Battleaxe-Recipe.png" alt="Carbonado Battleaxe" width="220" height="120">
-<img src="https://i.ibb.co/CVvmJqd/Onyx-Mace-Recipe.png" alt="Carbonado Mace" width="220" height="120">
-<img src="https://i.ibb.co/GRSdV0X/Onyx-Dagger-Recipe.png" alt="Carbonado Dagger" width="220" height="120">
+## Onyx
+<img src="https://i.ibb.co/28hYJtY/Onyx-Sword-Recipe.png" alt="Onyx Sword" width="220" height="120">
+<img src="https://i.ibb.co/xXqPkSY/Onyx-Battleaxe-Recipe.png" alt="Onyx Battleaxe" width="220" height="120">
+<img src="https://i.ibb.co/CVvmJqd/Onyx-Mace-Recipe.png" alt="Onyx Mace" width="220" height="120">
+<img src="https://i.ibb.co/GRSdV0X/Onyx-Dagger-Recipe.png" alt="Onyx Dagger" width="220" height="120">
 
 ## Turquoise
 <img src="https://i.ibb.co/4fHpTVg/Turqoise-Sword-Recipe.png" alt="Turquoise Sword" width="220" height="110">

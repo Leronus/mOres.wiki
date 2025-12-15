@@ -94,7 +94,7 @@
 <img src="https://i.ibb.co/gSkY31x/Moissanite-Shovel-Recipe.png" alt="Moissanite Shovel" width="440" height="220">
 <img src="https://i.ibb.co/GPFDb7w/Moissanite-Hoe-Recipe.png" alt="Moissanite Hoe" width="440" height="220">
 
-## Onyx (1.19) / Carbonado (1.16)
+## Onyx
 <img src="https://i.ibb.co/42hSdyf/Onyx-Pickaxe-Recipe.png" alt="Onyx Pickaxe" width="440" height="240">
 <img src="https://i.ibb.co/L1YrgZm/Onyx-Axe-Recipe.png" alt="Onyx Axe" width="440" height="240">
 <img src="https://i.ibb.co/hRZQGn9/Onyx-Shovel-Recipe.png" alt="Onyx Shovel" width="440" height="240">

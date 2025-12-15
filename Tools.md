@@ -77,6 +77,8 @@
 <img src="https://i.ibb.co/nks97vy/Tanzanite-Hoe-Recipe.png" alt="Tanzanite Hoe" width="440" height="220">
 
 ## Ruby
+![Auto-Smelting](https://i.ibb.co/df5QwWT/Fire-Resistance.png) **Auto Smelting** bonus effect
+***
 <img src="https://i.ibb.co/M6r502v/Ruby-Pickaxe-Recipe.png" alt="Ruby Pickaxe" width="440" height="220">
 <img src="https://i.ibb.co/XsJJjkF/Ruby-Axe-Recipe.png" alt="Ruby Axe" width="440" height="220">
 <img src="https://i.ibb.co/fNFY9mq/Ruby-Shovel-Recipe.png" alt="Ruby Shovel" width="440" height="220">

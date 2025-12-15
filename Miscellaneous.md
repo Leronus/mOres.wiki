@@ -1,4 +1,4 @@
-# 1.18.2 - 1.20.1
+# 1.18.2 - 1.21
 ## Flint & Steel
 - Steel ingot instead of iron ingot alternative
 <img src="https://i.ibb.co/Y3zrfj0/Flint-and-Steel-Recipe.png" alt="Flint and Steel" width="440" height="250">

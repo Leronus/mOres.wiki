@@ -4,7 +4,7 @@ On this page you can find all information regarding mOres.
 
 Below you may find all the **recipes**.
 
-* [Alloying (Ingots)](https://github.com/Leronus/mOres/wiki/Alloying-Ingots)
+* [Alloying (Ingots)](https://github.com/Leronus/mOres/wiki/Alloying-(Ingots))
 * [Armor](https://github.com/Leronus/mOres/wiki/Armor)
 * [Blocks](https://github.com/Leronus/mOres/wiki/Blocks)
 * [Food](https://github.com/Leronus/mOres/wiki/Food)

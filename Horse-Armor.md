@@ -78,7 +78,7 @@
 ***
 ![Moissanite Horse Armor](https://i.ibb.co/prcWFJC/Moissanite-Horse-Armour.png)
 
-## Onyx (1.19) / Carbonado (1.16)
+## Onyx
 - Protection: 14
 ***
 ![Carbonado Horse Armor](https://i.ibb.co/ZWQC2p2/Onyx-Horse-Armour-Recipe.png)

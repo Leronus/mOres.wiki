@@ -4,8 +4,6 @@
 - Bone Meal ![Bone Meal](https://i.ibb.co/r4nM6Rp/bone-meal.png)
 - Gunpowder ![Gunpowder](https://i.ibb.co/52BLMdC/gunpowder.png)
 
-&nbsp;
-
 ## Alloy Furnace
 - An Alloy Furnace ![Alloy Furnace](https://i.ibb.co/1v1NksR/alloy-furnace-front.png) is obtained by crafting 8 Tin Ingot ![Tin Ingot](https://i.ibb.co/xGtz5Kr/tin-ingot.png) + 1 Furnace ![Furnace](https://i.ibb.co/rsKNfHD/furnace-front.png)
 ***

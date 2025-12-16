@@ -23,15 +23,21 @@
 ***
 ![Bronze Ingot](https://i.ibb.co/0X1TQhs/Bronze-Ingot-Alloy-Recipe.png)
 
+&nbsp;
+
 ## Sterling Silver (Alloy Furnace)
 - A Sterling Silver Ingot ![Sterling Silver Ingot](https://i.ibb.co/LJTzRYD/sterling-ingot.png) is obtained by putting a Silver Ingot ![Silver Ingot](https://i.ibb.co/SrYskS4/silver-ingot.png) and a Copper Ingot ![Copper Ingot](https://i.ibb.co/8mfHmwy/copper-ingot.png) in a Alloy Furnace ![Alloy Furnace](https://i.ibb.co/1v1NksR/alloy-furnace-front.png)
 ***
 ![Sterling Silver Ingot](https://i.ibb.co/VxQhkVg/Sterling-Silver-Ingot-Alloy-Recipe.png)
 
+&nbsp;
+
 ## Carbon Steel (Alloy Furnace)
 - A Carbon Steel Ingot ![Carbon Steel Ingot](https://i.ibb.co/ySPx6DK/steel-ingot.png) is obtained by putting an Iron Ingot ![Iron Ingot](https://i.ibb.co/yQKG4tv/iron-ingot.png) and Coal ![Coal](https://i.ibb.co/HPn9QJM/coal.png) in a Alloy Furnace ![Alloy Furnace](https://i.ibb.co/1v1NksR/alloy-furnace-front.png)
 ***
 ![Carbon Steel Ingot](https://i.ibb.co/dWhdhnR/Carbon-Steel-Ingot-Alloy-Recipe.png)
+
+&nbsp;
 
 ## Graphene (Alloy Furnace)
 - A Graphene Gem ![Graphene Gem](https://i.ibb.co/HhwtFVx/graphene-gem.png) is obtained by putting a Turquoise Gem ![Turquoise Gem](https://i.ibb.co/vBH3g70/turquoise-gem.png) and a Onyx Gem ![Onyx Gem](https://i.ibb.co/vqNJfwQ/onyx-gem.png) in a Alloy Furnace ![Alloy Furnace](https://i.ibb.co/1v1NksR/alloy-furnace-front.png)

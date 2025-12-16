@@ -9,6 +9,10 @@
 ***
 ![Alloy Furnace](https://i.ibb.co/nRJYwCQ/Alloy-Furnace-Recipe.png)
 
+## Obsidian (Smithing)
+- Obsidian Ingot ![Obsidian Ingot](https://i.ibb.co/R29D2Gq/obsidian-ingot.png) is obtained by putting Obsidian ![Obsidian](https://i.ibb.co/6XxqGdY/obsidian.png) in a Blast Furnace ![Blast Furnace](https://i.ibb.co/7CX8M01/blast-furnace-front.png)
+***
+![Obsidian Ingot](https://i.ibb.co/Kz9sHq7S/Obsidian-Blasting.png)
 
 ## Bronze Ingot (Alloy)
 - A Bronze Ingot ![Bronze Ingot](https://i.ibb.co/ZgCczFk/bronze-ingot.png) is obtained by alloying a Tin Ingot ![Tin Ingot](https://i.ibb.co/xGtz5Kr/tin-ingot.png) and a Copper Ingot ![Copper Ingot](https://i.ibb.co/8mfHmwy/copper-ingot.png) in a Alloy Furnace ![Alloy Furnace](https://i.ibb.co/1v1NksR/alloy-furnace-front.png)
@@ -29,8 +33,3 @@
 - A Graphene Gem ![Graphene Gem](https://i.ibb.co/HhwtFVx/graphene-gem.png) is obtained by putting a Turquoise Gem ![Turquoise Gem](https://i.ibb.co/vBH3g70/turquoise-gem.png) and a Onyx Gem ![Onyx Gem](https://i.ibb.co/vqNJfwQ/onyx-gem.png) in a Alloy Furnace ![Alloy Furnace](https://i.ibb.co/1v1NksR/alloy-furnace-front.png)
 ***
 ![Graphene Gem](https://i.ibb.co/bH9GqN2/Graphene-Alloy-Recipe.png)
-
-## Obsidian (Smithing)
-- Obsidian Ingot ![Obsidian Ingot](https://i.ibb.co/R29D2Gq/obsidian-ingot.png) is obtained by putting Obsidian ![Obsidian](https://i.ibb.co/6XxqGdY/obsidian.png) in a Blast Furnace ![Blast Furnace](https://i.ibb.co/7CX8M01/blast-furnace-front.png)
-***
-![Obsidian Ingot](https://i.ibb.co/Kz9sHq7S/Obsidian-Blasting.png)

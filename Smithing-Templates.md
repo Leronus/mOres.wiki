@@ -1,5 +1,5 @@
 ## Obsidian Upgrade Smithing Template
-- Obsidian equipment is obtained by combining any Diamond ![Diamond](https://i.ibb.co/n7sDTR5/diamond.png) equipment with an Obsidian Ingot ![Obsidian Ingot](https://i.ibb.co/R29D2Gq/obsidian-ingot.png) in a Smithing Table ![Smithing Table](https://i.ibb.co/hSNL5fk/smithing-table-front.png)
+- Obtain Obsidian equipment by combining any Diamond ![Diamond](https://i.ibb.co/n7sDTR5/diamond.png) equipment with an Obsidian Ingot ![Obsidian Ingot](https://i.ibb.co/R29D2Gq/obsidian-ingot.png) in a Smithing Table ![Smithing Table](https://i.ibb.co/hSNL5fk/smithing-table-front.png)
 ***
 ![Obsidian Alloy Smithing Template](https://i.ibb.co/7PrRj0B/image.png)
 

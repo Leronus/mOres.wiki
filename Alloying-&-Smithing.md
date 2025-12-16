@@ -33,5 +33,4 @@
 ## Obsidian Smithing
 - Obsidian Ingot ![Obsidian Ingot](https://i.ibb.co/R29D2Gq/obsidian-ingot.png) is obtained by blasting Obsidian ![Obsidian](https://i.ibb.co/6XxqGdY/obsidian.png) in a Blast Furnace ![Blast Furnace](https://i.ibb.co/7CX8M01/blast-furnace-front.png)
 ***
-- Image is to be replaced (W.I.P.)
 ![Obsidian Ingot](https://ibb.co/Dg7MnCkT)

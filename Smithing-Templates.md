@@ -22,10 +22,10 @@
 
 &nbsp;
 
-## Steel Alloy Smithing Template
-- A Steel Ingot ![Steel Ingot](https://i.ibb.co/ySPx6DK/steel-ingot.png) is obtained by putting an Iron Ingot ![Iron Ingot](https://i.ibb.co/yQKG4tv/iron-ingot.png) and a Coal ![Coal](https://i.ibb.co/HPn9QJM/coal.png) in a Smithing Table ![Smithing Table](https://i.ibb.co/hSNL5fk/smithing-table-front.png)
+## Carbon Steel Alloy Smithing Template
+- A Carbon Steel Ingot ![Steel Ingot](https://i.ibb.co/ySPx6DK/steel-ingot.png) is obtained by putting an Iron Ingot ![Iron Ingot](https://i.ibb.co/yQKG4tv/iron-ingot.png) and a Coal ![Coal](https://i.ibb.co/HPn9QJM/coal.png) in a Smithing Table ![Smithing Table](https://i.ibb.co/hSNL5fk/smithing-table-front.png)
 ***
-![Sterling Silver Alloy Smithing Template Recipe](https://i.ibb.co/ksJVGhWc/Sterling-Silver-Alloy-Smithing-Table-Recipe.png)
+![Carbon Steel Alloy Smithing Template Recipe](https://i.ibb.co/nq1zrv6c/Carbon-Steel-Alloy-Smithing-Table-Recipe.png)
 
 &nbsp;
 

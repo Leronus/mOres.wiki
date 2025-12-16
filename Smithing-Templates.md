@@ -3,7 +3,7 @@
 ***
 ![Obsidian Alloy Smithing Template](https://i.ibb.co/7PrRj0B/image.png)
 
-#1.20.2/3/4 only
+# 1.20.2/3/4 only
 ## Bronze Alloy Smithing Template
 - A Bronze Ingot ![Bronze Ingot](https://i.ibb.co/L6MPPY7/bronze-ingot.png) is obtained by putting a Tin Ingot ![Tin Ingot](https://i.ibb.co/xGtz5Kr/tin-ingot.png) and a Copper Ingot ![Copper Ingot](https://i.ibb.co/8mfHmwy/copper-ingot.png) in a Smithing Table ![Smithing Table](https://i.ibb.co/hSNL5fk/smithing-table-front.png)
 ***

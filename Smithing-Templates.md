@@ -37,5 +37,5 @@
 ![Graphene Alloy Smithing Template](https://i.ibb.co/7PrRj0B/Graphene-Alloy-Smithing-Template.png)
 - A Graphene Gem ![Graphene Gem](https://i.ibb.co/HhwtFVx/graphene-gem.png) is obtained by putting a Turquoise Gem ![Turquoise Gem](https://i.ibb.co/vBH3g70/turquoise-gem.png) and a Onyx Gem ![Onyx Gem](https://i.ibb.co/vqNJfwQ/onyx-gem.png) in a Alloy Furnace ![Alloy Furnace](https://i.ibb.co/hSNL5fk/smithing-table-front.png)
 ***
-- 100% chance to spawn in end city treasure
 ![Graphene Alloy Smithing Template Recipe](https://i.ibb.co/MDbD3pp3/Graphene-Alloy-Smithing-Table-Recipe.png)
+- 100% chance to spawn in end city treasure

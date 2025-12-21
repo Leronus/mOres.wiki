@@ -23,6 +23,7 @@
 - 45% chance to spawn in abandoned_mineshaft/simple_dungeon/village_armorer, 30% chance in underwater ruin
 ***
 ![Sterling Silver Alloy Smithing Template Recipe](https://i.ibb.co/ksJVGhWc/Sterling-Silver-Alloy-Smithing-Table-Recipe.png)
+
 &nbsp;
 
 ## Carbon Steel Alloy Smithing Template
@@ -31,6 +32,7 @@
 - 20% chance to spawn in abandoned_mineshaft/simple_dungeon/village_armorer, 30% chance in underwater ruin
 ***
 ![Carbon Steel Alloy Smithing Template Recipe](https://i.ibb.co/nq1zrv6c/Carbon-Steel-Alloy-Smithing-Table-Recipe.png)
+
 &nbsp;
 
 ## Graphene Alloy Smithing Template

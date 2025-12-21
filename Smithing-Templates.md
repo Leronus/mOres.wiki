@@ -2,7 +2,8 @@
 ## Obsidian Upgrade Smithing Template
 ![Obsidian Upgrade Smithing Template](https://i.ibb.co/XxBvxNJD/Obsidian-Upgrade-Smithing-Template.png)
 - Obtain Obsidian equipment by combining any Diamond ![Diamond](https://i.ibb.co/n7sDTR5/diamond.png) equipment with an Obsidian Ingot ![Obsidian Ingot](https://i.ibb.co/R29D2Gq/obsidian-ingot.png) in a Smithing Table ![Smithing Table](https://i.ibb.co/hSNL5fk/smithing-table-front.png)
-- 
+- 70% chance to spawn in ancient city, 25% chance to spawn in bastion treasure/other
+***
 ***
 
 &nbsp;
@@ -11,7 +12,7 @@
 ## Bronze Alloy Smithing Template
 ![Bronze Alloy Smithing Template](https://i.ibb.co/cKD0JPwx/Bronze-Alloy-Smithing-Template.png)
 - A Bronze Ingot ![Bronze Ingot](https://i.ibb.co/L6MPPY7/bronze-ingot.png) is obtained by putting a Copper Ingot ![Copper Ingot](https://i.ibb.co/8mfHmwy/copper-ingot.png) and a Tin Ingot ![Tin Ingot](https://i.ibb.co/xGtz5Kr/tin-ingot.png) in a Smithing Table ![Smithing Table](https://i.ibb.co/hSNL5fk/smithing-table-front.png)
-- 60% chance to spawn in abandoned mineshaft
+- 60% chance to spawn in abandoned_mineshaft/simple_dungeon/village_armorer, 30% chance in underwater ruin, 
 ***
 ![Bronze Alloy Smithing Template Recipe](https://i.ibb.co/HT8gSsF9/Bronze-Alloy-Smithing-Table-Recipe.png)
 
@@ -22,7 +23,7 @@
 - A Sterling Silver Ingot ![Sterling Silver Ingot](https://i.ibb.co/LJTzRYD/sterling-ingot.png) is obtained by putting a Silver Ingot ![Silver Ingot](https://i.ibb.co/SrYskS4/silver-ingot.png) and a Copper Ingot ![Copper Ingot](https://i.ibb.co/8mfHmwy/copper-ingot.png) in a Smithing Table ![Smithing Table](https://i.ibb.co/hSNL5fk/smithing-table-front.png)
 ***
 ![Sterling Silver Alloy Smithing Template Recipe](https://i.ibb.co/ksJVGhWc/Sterling-Silver-Alloy-Smithing-Table-Recipe.png)
-- 45% chance to spawn in abandoned mineshaft
+- 45% chance to spawn in abandoned_mineshaft/simple_dungeon/village_armorer, 30% chance in underwater ruin
 &nbsp;
 
 ## Carbon Steel Alloy Smithing Template
@@ -30,7 +31,7 @@
 - A Carbon Steel Ingot ![Steel Ingot](https://i.ibb.co/ySPx6DK/steel-ingot.png) is obtained by putting an Iron Ingot ![Iron Ingot](https://i.ibb.co/yQKG4tv/iron-ingot.png) and a Coal ![Coal](https://i.ibb.co/HPn9QJM/coal.png) in a Smithing Table ![Smithing Table](https://i.ibb.co/hSNL5fk/smithing-table-front.png)
 ***
 ![Carbon Steel Alloy Smithing Template Recipe](https://i.ibb.co/nq1zrv6c/Carbon-Steel-Alloy-Smithing-Table-Recipe.png)
-- 20% chance to spawn in abandoned mineshaft
+- 20% chance to spawn in abandoned_mineshaft/simple_dungeon/village_armorer, 30% chance in underwater ruin
 &nbsp;
 
 ## Graphene Alloy Smithing Template
